@@ -1,0 +1,2213 @@
+{
+ "n_episodes": 20,
+ "orchestrator": "oracle",
+ "judge": "oracle",
+ "latency_s": null,
+ "command_success_rate": 0.35,
+ "end_reasons": {
+  "judged_all_done": 6,
+  "budget": 14
+ },
+ "mean_steps_used": 1447.35,
+ "attempts": {
+  "n": 124,
+  "outcomes": {
+   "done": 21,
+   "failed": 13,
+   "timeout": 78,
+   "budget": 12
+  },
+  "truth_done_at_stop": 21
+ },
+ "verdicts": {
+  "n": 28947,
+  "agree": 28947,
+  "premature_done": 0,
+  "false_failed": 0,
+  "errors": 0
+ },
+ "monitor_read": {
+  "n": 20,
+  "exact": 20,
+  "exact_rate": 1.0,
+  "type_set_rate": 1.0,
+  "pair_precision": 1.0,
+  "pair_recall": 1.0,
+  "parse_failures": 0
+ },
+ "per_part_type": {
+  "gear_ring": {
+   "attempts": 26,
+   "judged_done": 4,
+   "truth_done": 4
+  },
+  "dome_nut": {
+   "attempts": 37,
+   "judged_done": 4,
+   "truth_done": 4
+  },
+  "spacer_ring": {
+   "attempts": 36,
+   "judged_done": 3,
+   "truth_done": 3
+  },
+  "flange_nut": {
+   "attempts": 10,
+   "judged_done": 4,
+   "truth_done": 4
+  },
+  "hex_nut": {
+   "attempts": 15,
+   "judged_done": 6,
+   "truth_done": 6
+  }
+ },
+ "elapsed_s": 3190.630400657654,
+ "episodes": [
+  {
+   "seed": 10000,
+   "success": false,
+   "reason": "gear_ring: required 2, placed 1; spacer_ring: required 3, placed 1",
+   "end_reason": "budget",
+   "steps_used": 2100,
+   "budget": 2100,
+   "attempts": [
+    {
+     "index": 0,
+     "part_type": "gear_ring",
+     "outcome": "done",
+     "steps": 148,
+     "judge_calls": 148,
+     "truth_done_at_stop": true
+    },
+    {
+     "index": 1,
+     "part_type": "gear_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 2,
+     "part_type": "gear_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 3,
+     "part_type": "gear_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 4,
+     "part_type": "gear_ring",
+     "outcome": "failed",
+     "steps": 65,
+     "judge_calls": 65,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 5,
+     "part_type": "gear_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 6,
+     "part_type": "gear_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 7,
+     "part_type": "gear_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 8,
+     "part_type": "gear_ring",
+     "outcome": "budget",
+     "steps": 87,
+     "judge_calls": 88,
+     "truth_done_at_stop": false
+    }
+   ],
+   "judge": {
+    "n": 2100,
+    "agree": 2100,
+    "premature_done": 0,
+    "false_failed": 0,
+    "confusion": {
+     "in_progress->in_progress": 2098,
+     "done->done": 1,
+     "failed->failed": 1
+    },
+    "mean_latency_s": 0.0024380952380952383,
+    "errors": 0
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "gear_ring",
+      "quantity": 2
+     },
+     {
+      "part_type": "spacer_ring",
+      "quantity": 3
+     }
+    ],
+    "instruction_text": "Put 2 gear rings and 3 spacer rings in the tray.",
+    "seed": 10000
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "gear_ring",
+      "quantity": 2
+     },
+     {
+      "part_type": "spacer_ring",
+      "quantity": 3
+     }
+    ],
+    "instruction_text": "Put 2 gear rings and 3 spacer rings in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "episode_dir": "runs/eval_v2_oracle/episodes/ep0000_seed10000"
+  },
+  {
+   "seed": 10001,
+   "success": false,
+   "reason": "dome_nut: required 2, placed 0; flange_nut: required 1, placed 0; gear_ring: 1 unrequested part(s) in tray",
+   "end_reason": "budget",
+   "steps_used": 1800,
+   "budget": 1800,
+   "attempts": [
+    {
+     "index": 0,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 1,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 2,
+     "part_type": "dome_nut",
+     "outcome": "failed",
+     "steps": 170,
+     "judge_calls": 170,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 3,
+     "part_type": "dome_nut",
+     "outcome": "failed",
+     "steps": 84,
+     "judge_calls": 84,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 4,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 5,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 6,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 7,
+     "part_type": "dome_nut",
+     "outcome": "budget",
+     "steps": 46,
+     "judge_calls": 47,
+     "truth_done_at_stop": false
+    }
+   ],
+   "judge": {
+    "n": 1800,
+    "agree": 1800,
+    "premature_done": 0,
+    "false_failed": 0,
+    "confusion": {
+     "in_progress->in_progress": 1798,
+     "failed->failed": 2
+    },
+    "mean_latency_s": 0.0022433333333333333,
+    "errors": 0
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "dome_nut",
+      "quantity": 2
+     },
+     {
+      "part_type": "flange_nut",
+      "quantity": 1
+     },
+     {
+      "part_type": "spacer_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 dome nuts, 1 flange nut and 1 spacer ring in the tray.",
+    "seed": 10001
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "dome_nut",
+      "quantity": 2
+     },
+     {
+      "part_type": "flange_nut",
+      "quantity": 1
+     },
+     {
+      "part_type": "spacer_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 dome nuts, 1 flange nut and 1 spacer ring in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "episode_dir": "runs/eval_v2_oracle/episodes/ep0001_seed10001"
+  },
+  {
+   "seed": 10002,
+   "success": false,
+   "reason": "gear_ring: required 2, placed 0; flange_nut: required 1, placed 0",
+   "end_reason": "budget",
+   "steps_used": 1500,
+   "budget": 1500,
+   "attempts": [
+    {
+     "index": 0,
+     "part_type": "gear_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 1,
+     "part_type": "gear_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 2,
+     "part_type": "gear_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 3,
+     "part_type": "gear_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 4,
+     "part_type": "gear_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    }
+   ],
+   "judge": {
+    "n": 1500,
+    "agree": 1500,
+    "premature_done": 0,
+    "false_failed": 0,
+    "confusion": {
+     "in_progress->in_progress": 1500
+    },
+    "mean_latency_s": 0.0,
+    "errors": 0
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "gear_ring",
+      "quantity": 2
+     },
+     {
+      "part_type": "flange_nut",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 gear rings and 1 flange nut in the tray.",
+    "seed": 10002
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "gear_ring",
+      "quantity": 2
+     },
+     {
+      "part_type": "flange_nut",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 gear rings and 1 flange nut in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "episode_dir": "runs/eval_v2_oracle/episodes/ep0002_seed10002"
+  },
+  {
+   "seed": 10003,
+   "success": false,
+   "reason": "spacer_ring: required 1, placed 0; dome_nut: required 2, placed 0; hex_nut: 1 unrequested part(s) in tray",
+   "end_reason": "budget",
+   "steps_used": 1800,
+   "budget": 1800,
+   "attempts": [
+    {
+     "index": 0,
+     "part_type": "spacer_ring",
+     "outcome": "failed",
+     "steps": 189,
+     "judge_calls": 189,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 1,
+     "part_type": "spacer_ring",
+     "outcome": "failed",
+     "steps": 127,
+     "judge_calls": 127,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 2,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 3,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 4,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 5,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 6,
+     "part_type": "spacer_ring",
+     "outcome": "budget",
+     "steps": 284,
+     "judge_calls": 285,
+     "truth_done_at_stop": false
+    }
+   ],
+   "judge": {
+    "n": 1800,
+    "agree": 1800,
+    "premature_done": 0,
+    "false_failed": 0,
+    "confusion": {
+     "in_progress->in_progress": 1798,
+     "failed->failed": 2
+    },
+    "mean_latency_s": 0.003451111111111111,
+    "errors": 0
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "spacer_ring",
+      "quantity": 1
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     },
+     {
+      "part_type": "dome_nut",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 1 spacer ring, 1 gear ring and 2 dome nuts in the tray.",
+    "seed": 10003
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "spacer_ring",
+      "quantity": 1
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     },
+     {
+      "part_type": "dome_nut",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 1 spacer ring, 1 gear ring and 2 dome nuts in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "episode_dir": "runs/eval_v2_oracle/episodes/ep0003_seed10003"
+  },
+  {
+   "seed": 10004,
+   "success": false,
+   "reason": "dome_nut: required 2, placed 1; flange_nut: required 3, placed 1",
+   "end_reason": "budget",
+   "steps_used": 2400,
+   "budget": 2400,
+   "attempts": [
+    {
+     "index": 0,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 1,
+     "part_type": "dome_nut",
+     "outcome": "done",
+     "steps": 77,
+     "judge_calls": 77,
+     "truth_done_at_stop": true
+    },
+    {
+     "index": 2,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 3,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 4,
+     "part_type": "dome_nut",
+     "outcome": "failed",
+     "steps": 86,
+     "judge_calls": 86,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 5,
+     "part_type": "dome_nut",
+     "outcome": "failed",
+     "steps": 77,
+     "judge_calls": 77,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 6,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 7,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 8,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 9,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 10,
+     "part_type": "dome_nut",
+     "outcome": "budget",
+     "steps": 60,
+     "judge_calls": 61,
+     "truth_done_at_stop": false
+    }
+   ],
+   "judge": {
+    "n": 2400,
+    "agree": 2400,
+    "premature_done": 0,
+    "false_failed": 0,
+    "confusion": {
+     "in_progress->in_progress": 2397,
+     "done->done": 1,
+     "failed->failed": 2
+    },
+    "mean_latency_s": 0.0034062500000000004,
+    "errors": 0
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "dome_nut",
+      "quantity": 2
+     },
+     {
+      "part_type": "flange_nut",
+      "quantity": 3
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 dome nuts, 3 flange nuts and 1 gear ring in the tray.",
+    "seed": 10004
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "dome_nut",
+      "quantity": 2
+     },
+     {
+      "part_type": "flange_nut",
+      "quantity": 3
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 dome nuts, 3 flange nuts and 1 gear ring in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "episode_dir": "runs/eval_v2_oracle/episodes/ep0004_seed10004"
+  },
+  {
+   "seed": 10005,
+   "success": true,
+   "reason": "ok",
+   "end_reason": "judged_all_done",
+   "steps_used": 192,
+   "budget": 900,
+   "attempts": [
+    {
+     "index": 0,
+     "part_type": "spacer_ring",
+     "outcome": "done",
+     "steps": 192,
+     "judge_calls": 192,
+     "truth_done_at_stop": true
+    }
+   ],
+   "judge": {
+    "n": 192,
+    "agree": 192,
+    "premature_done": 0,
+    "false_failed": 0,
+    "confusion": {
+     "in_progress->in_progress": 191,
+     "done->done": 1
+    },
+    "mean_latency_s": 1.5625e-05,
+    "errors": 0
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "spacer_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 1 spacer ring in the tray.",
+    "seed": 10005
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "spacer_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 1 spacer ring in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "episode_dir": "runs/eval_v2_oracle/episodes/ep0005_seed10005"
+  },
+  {
+   "seed": 10006,
+   "success": false,
+   "reason": "dome_nut: required 3, placed 2",
+   "end_reason": "budget",
+   "steps_used": 1500,
+   "budget": 1500,
+   "attempts": [
+    {
+     "index": 0,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 1,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 2,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 3,
+     "part_type": "dome_nut",
+     "outcome": "done",
+     "steps": 108,
+     "judge_calls": 108,
+     "truth_done_at_stop": true
+    },
+    {
+     "index": 4,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 5,
+     "part_type": "dome_nut",
+     "outcome": "done",
+     "steps": 68,
+     "judge_calls": 68,
+     "truth_done_at_stop": true
+    },
+    {
+     "index": 6,
+     "part_type": "dome_nut",
+     "outcome": "budget",
+     "steps": 124,
+     "judge_calls": 125,
+     "truth_done_at_stop": false
+    }
+   ],
+   "judge": {
+    "n": 1500,
+    "agree": 1500,
+    "premature_done": 0,
+    "false_failed": 0,
+    "confusion": {
+     "in_progress->in_progress": 1498,
+     "done->done": 2
+    },
+    "mean_latency_s": 0.0007486666666666667,
+    "errors": 0
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "dome_nut",
+      "quantity": 3
+     }
+    ],
+    "instruction_text": "Put 3 dome nuts in the tray.",
+    "seed": 10006
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "dome_nut",
+      "quantity": 3
+     }
+    ],
+    "instruction_text": "Put 3 dome nuts in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "episode_dir": "runs/eval_v2_oracle/episodes/ep0006_seed10006"
+  },
+  {
+   "seed": 10007,
+   "success": false,
+   "reason": "spacer_ring: required 3, placed 1; gear_ring: required 1, placed 0; flange_nut: required 1, placed 0",
+   "end_reason": "budget",
+   "steps_used": 2100,
+   "budget": 2100,
+   "attempts": [
+    {
+     "index": 0,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 1,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 2,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 3,
+     "part_type": "spacer_ring",
+     "outcome": "done",
+     "steps": 117,
+     "judge_calls": 117,
+     "truth_done_at_stop": true
+    },
+    {
+     "index": 4,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 5,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 6,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 7,
+     "part_type": "spacer_ring",
+     "outcome": "budget",
+     "steps": 183,
+     "judge_calls": 184,
+     "truth_done_at_stop": false
+    }
+   ],
+   "judge": {
+    "n": 2100,
+    "agree": 2100,
+    "premature_done": 0,
+    "false_failed": 0,
+    "confusion": {
+     "in_progress->in_progress": 2099,
+     "done->done": 1
+    },
+    "mean_latency_s": 0.0018966666666666667,
+    "errors": 0
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "spacer_ring",
+      "quantity": 3
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     },
+     {
+      "part_type": "flange_nut",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 3 spacer rings, 1 gear ring and 1 flange nut in the tray.",
+    "seed": 10007
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "spacer_ring",
+      "quantity": 3
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     },
+     {
+      "part_type": "flange_nut",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 3 spacer rings, 1 gear ring and 1 flange nut in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "episode_dir": "runs/eval_v2_oracle/episodes/ep0007_seed10007"
+  },
+  {
+   "seed": 10008,
+   "success": false,
+   "reason": "flange_nut: required 2, placed 1; spacer_ring: required 1, placed 0",
+   "end_reason": "budget",
+   "steps_used": 1500,
+   "budget": 1500,
+   "attempts": [
+    {
+     "index": 0,
+     "part_type": "flange_nut",
+     "outcome": "done",
+     "steps": 92,
+     "judge_calls": 92,
+     "truth_done_at_stop": true
+    },
+    {
+     "index": 1,
+     "part_type": "flange_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 2,
+     "part_type": "flange_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 3,
+     "part_type": "flange_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 4,
+     "part_type": "flange_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 5,
+     "part_type": "flange_nut",
+     "outcome": "budget",
+     "steps": 208,
+     "judge_calls": 209,
+     "truth_done_at_stop": false
+    }
+   ],
+   "judge": {
+    "n": 1500,
+    "agree": 1500,
+    "premature_done": 0,
+    "false_failed": 0,
+    "confusion": {
+     "in_progress->in_progress": 1499,
+     "done->done": 1
+    },
+    "mean_latency_s": 0.0018986666666666666,
+    "errors": 0
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "flange_nut",
+      "quantity": 2
+     },
+     {
+      "part_type": "spacer_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 flange nuts and 1 spacer ring in the tray.",
+    "seed": 10008
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "flange_nut",
+      "quantity": 2
+     },
+     {
+      "part_type": "spacer_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 flange nuts and 1 spacer ring in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "episode_dir": "runs/eval_v2_oracle/episodes/ep0008_seed10008"
+  },
+  {
+   "seed": 10009,
+   "success": false,
+   "reason": "spacer_ring: required 2, placed 0; gear_ring: required 2, placed 0",
+   "end_reason": "budget",
+   "steps_used": 1800,
+   "budget": 1800,
+   "attempts": [
+    {
+     "index": 0,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 1,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 2,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 3,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 4,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 5,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    }
+   ],
+   "judge": {
+    "n": 1800,
+    "agree": 1800,
+    "premature_done": 0,
+    "false_failed": 0,
+    "confusion": {
+     "in_progress->in_progress": 1800
+    },
+    "mean_latency_s": 0.0,
+    "errors": 0
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "spacer_ring",
+      "quantity": 2
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 2 spacer rings and 2 gear rings in the tray.",
+    "seed": 10009
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "spacer_ring",
+      "quantity": 2
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 2 spacer rings and 2 gear rings in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "episode_dir": "runs/eval_v2_oracle/episodes/ep0009_seed10009"
+  },
+  {
+   "seed": 10010,
+   "success": true,
+   "reason": "ok",
+   "end_reason": "judged_all_done",
+   "steps_used": 62,
+   "budget": 900,
+   "attempts": [
+    {
+     "index": 0,
+     "part_type": "flange_nut",
+     "outcome": "done",
+     "steps": 62,
+     "judge_calls": 62,
+     "truth_done_at_stop": true
+    }
+   ],
+   "judge": {
+    "n": 62,
+    "agree": 62,
+    "premature_done": 0,
+    "false_failed": 0,
+    "confusion": {
+     "in_progress->in_progress": 61,
+     "done->done": 1
+    },
+    "mean_latency_s": 0.00012903225806451613,
+    "errors": 0
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "flange_nut",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 1 flange nut in the tray.",
+    "seed": 10010
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "flange_nut",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 1 flange nut in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "episode_dir": "runs/eval_v2_oracle/episodes/ep0010_seed10010"
+  },
+  {
+   "seed": 10011,
+   "success": false,
+   "reason": "spacer_ring: required 2, placed 1",
+   "end_reason": "budget",
+   "steps_used": 1500,
+   "budget": 1500,
+   "attempts": [
+    {
+     "index": 0,
+     "part_type": "dome_nut",
+     "outcome": "done",
+     "steps": 61,
+     "judge_calls": 61,
+     "truth_done_at_stop": true
+    },
+    {
+     "index": 1,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 2,
+     "part_type": "spacer_ring",
+     "outcome": "done",
+     "steps": 140,
+     "judge_calls": 140,
+     "truth_done_at_stop": true
+    },
+    {
+     "index": 3,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 4,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 5,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 6,
+     "part_type": "spacer_ring",
+     "outcome": "budget",
+     "steps": 99,
+     "judge_calls": 100,
+     "truth_done_at_stop": false
+    }
+   ],
+   "judge": {
+    "n": 1500,
+    "agree": 1500,
+    "premature_done": 0,
+    "false_failed": 0,
+    "confusion": {
+     "in_progress->in_progress": 1498,
+     "done->done": 2
+    },
+    "mean_latency_s": 0.0026060000000000002,
+    "errors": 0
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "dome_nut",
+      "quantity": 1
+     },
+     {
+      "part_type": "spacer_ring",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 1 dome nut and 2 spacer rings in the tray.",
+    "seed": 10011
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "dome_nut",
+      "quantity": 1
+     },
+     {
+      "part_type": "spacer_ring",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 1 dome nut and 2 spacer rings in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "episode_dir": "runs/eval_v2_oracle/episodes/ep0011_seed10011"
+  },
+  {
+   "seed": 10012,
+   "success": true,
+   "reason": "ok",
+   "end_reason": "judged_all_done",
+   "steps_used": 678,
+   "budget": 900,
+   "attempts": [
+    {
+     "index": 0,
+     "part_type": "gear_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 1,
+     "part_type": "gear_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 2,
+     "part_type": "gear_ring",
+     "outcome": "done",
+     "steps": 78,
+     "judge_calls": 78,
+     "truth_done_at_stop": true
+    }
+   ],
+   "judge": {
+    "n": 678,
+    "agree": 678,
+    "premature_done": 0,
+    "false_failed": 0,
+    "confusion": {
+     "in_progress->in_progress": 677,
+     "done->done": 1
+    },
+    "mean_latency_s": 8.849557522123894e-06,
+    "errors": 0
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 1 gear ring in the tray.",
+    "seed": 10012
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 1 gear ring in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "episode_dir": "runs/eval_v2_oracle/episodes/ep0012_seed10012"
+  },
+  {
+   "seed": 10013,
+   "success": false,
+   "reason": "spacer_ring: required 2, placed 0",
+   "end_reason": "budget",
+   "steps_used": 1800,
+   "budget": 1800,
+   "attempts": [
+    {
+     "index": 0,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 1,
+     "part_type": "spacer_ring",
+     "outcome": "failed",
+     "steps": 74,
+     "judge_calls": 74,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 2,
+     "part_type": "spacer_ring",
+     "outcome": "failed",
+     "steps": 140,
+     "judge_calls": 140,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 3,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 4,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 5,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 6,
+     "part_type": "spacer_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 7,
+     "part_type": "spacer_ring",
+     "outcome": "budget",
+     "steps": 86,
+     "judge_calls": 87,
+     "truth_done_at_stop": false
+    }
+   ],
+   "judge": {
+    "n": 1800,
+    "agree": 1800,
+    "premature_done": 0,
+    "false_failed": 0,
+    "confusion": {
+     "in_progress->in_progress": 1798,
+     "failed->failed": 2
+    },
+    "mean_latency_s": 0.002318888888888889,
+    "errors": 0
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "spacer_ring",
+      "quantity": 2
+     },
+     {
+      "part_type": "dome_nut",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 2 spacer rings and 2 dome nuts in the tray.",
+    "seed": 10013
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "spacer_ring",
+      "quantity": 2
+     },
+     {
+      "part_type": "dome_nut",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 2 spacer rings and 2 dome nuts in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "episode_dir": "runs/eval_v2_oracle/episodes/ep0013_seed10013"
+  },
+  {
+   "seed": 10014,
+   "success": true,
+   "reason": "ok",
+   "end_reason": "judged_all_done",
+   "steps_used": 1203,
+   "budget": 1500,
+   "attempts": [
+    {
+     "index": 0,
+     "part_type": "hex_nut",
+     "outcome": "done",
+     "steps": 200,
+     "judge_calls": 200,
+     "truth_done_at_stop": true
+    },
+    {
+     "index": 1,
+     "part_type": "hex_nut",
+     "outcome": "done",
+     "steps": 277,
+     "judge_calls": 277,
+     "truth_done_at_stop": true
+    },
+    {
+     "index": 2,
+     "part_type": "hex_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 3,
+     "part_type": "hex_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 4,
+     "part_type": "hex_nut",
+     "outcome": "done",
+     "steps": 126,
+     "judge_calls": 126,
+     "truth_done_at_stop": true
+    }
+   ],
+   "judge": {
+    "n": 1203,
+    "agree": 1203,
+    "premature_done": 0,
+    "false_failed": 0,
+    "confusion": {
+     "in_progress->in_progress": 1200,
+     "done->done": 3
+    },
+    "mean_latency_s": 0.002906899418121363,
+    "errors": 0
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "hex_nut",
+      "quantity": 3
+     }
+    ],
+    "instruction_text": "Put 3 hex nuts in the tray.",
+    "seed": 10014
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "hex_nut",
+      "quantity": 3
+     }
+    ],
+    "instruction_text": "Put 3 hex nuts in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "episode_dir": "runs/eval_v2_oracle/episodes/ep0014_seed10014"
+  },
+  {
+   "seed": 10015,
+   "success": true,
+   "reason": "ok",
+   "end_reason": "budget",
+   "steps_used": 1500,
+   "budget": 1500,
+   "attempts": [
+    {
+     "index": 0,
+     "part_type": "gear_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 1,
+     "part_type": "gear_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 2,
+     "part_type": "gear_ring",
+     "outcome": "failed",
+     "steps": 231,
+     "judge_calls": 231,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 3,
+     "part_type": "gear_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 4,
+     "part_type": "gear_ring",
+     "outcome": "done",
+     "steps": 122,
+     "judge_calls": 122,
+     "truth_done_at_stop": true
+    },
+    {
+     "index": 5,
+     "part_type": "hex_nut",
+     "outcome": "done",
+     "steps": 92,
+     "judge_calls": 92,
+     "truth_done_at_stop": true
+    },
+    {
+     "index": 6,
+     "part_type": "hex_nut",
+     "outcome": "budget",
+     "steps": 155,
+     "judge_calls": 156,
+     "truth_done_at_stop": false
+    }
+   ],
+   "judge": {
+    "n": 1500,
+    "agree": 1500,
+    "premature_done": 0,
+    "false_failed": 0,
+    "confusion": {
+     "in_progress->in_progress": 1497,
+     "failed->failed": 1,
+     "done->done": 2
+    },
+    "mean_latency_s": 0.0014433333333333334,
+    "errors": 0
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     },
+     {
+      "part_type": "hex_nut",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 1 gear ring and 2 hex nuts in the tray.",
+    "seed": 10015
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     },
+     {
+      "part_type": "hex_nut",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 1 gear ring and 2 hex nuts in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "episode_dir": "runs/eval_v2_oracle/episodes/ep0015_seed10015"
+  },
+  {
+   "seed": 10016,
+   "success": true,
+   "reason": "ok",
+   "end_reason": "judged_all_done",
+   "steps_used": 456,
+   "budget": 1200,
+   "attempts": [
+    {
+     "index": 0,
+     "part_type": "flange_nut",
+     "outcome": "done",
+     "steps": 82,
+     "judge_calls": 82,
+     "truth_done_at_stop": true
+    },
+    {
+     "index": 1,
+     "part_type": "flange_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 2,
+     "part_type": "flange_nut",
+     "outcome": "done",
+     "steps": 74,
+     "judge_calls": 74,
+     "truth_done_at_stop": true
+    }
+   ],
+   "judge": {
+    "n": 456,
+    "agree": 456,
+    "premature_done": 0,
+    "false_failed": 0,
+    "confusion": {
+     "in_progress->in_progress": 454,
+     "done->done": 2
+    },
+    "mean_latency_s": 0.001662280701754386,
+    "errors": 0
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "flange_nut",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 2 flange nuts in the tray.",
+    "seed": 10016
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "flange_nut",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 2 flange nuts in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "episode_dir": "runs/eval_v2_oracle/episodes/ep0016_seed10016"
+  },
+  {
+   "seed": 10017,
+   "success": true,
+   "reason": "ok",
+   "end_reason": "judged_all_done",
+   "steps_used": 1156,
+   "budget": 1500,
+   "attempts": [
+    {
+     "index": 0,
+     "part_type": "hex_nut",
+     "outcome": "done",
+     "steps": 85,
+     "judge_calls": 85,
+     "truth_done_at_stop": true
+    },
+    {
+     "index": 1,
+     "part_type": "hex_nut",
+     "outcome": "done",
+     "steps": 107,
+     "judge_calls": 107,
+     "truth_done_at_stop": true
+    },
+    {
+     "index": 2,
+     "part_type": "gear_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 3,
+     "part_type": "gear_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 4,
+     "part_type": "gear_ring",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 5,
+     "part_type": "gear_ring",
+     "outcome": "done",
+     "steps": 64,
+     "judge_calls": 64,
+     "truth_done_at_stop": true
+    }
+   ],
+   "judge": {
+    "n": 1156,
+    "agree": 1156,
+    "premature_done": 0,
+    "false_failed": 0,
+    "confusion": {
+     "in_progress->in_progress": 1153,
+     "done->done": 3
+    },
+    "mean_latency_s": 0.003540657439446367,
+    "errors": 0
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "hex_nut",
+      "quantity": 2
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 hex nuts and 1 gear ring in the tray.",
+    "seed": 10017
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "hex_nut",
+      "quantity": 2
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 hex nuts and 1 gear ring in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "episode_dir": "runs/eval_v2_oracle/episodes/ep0017_seed10017"
+  },
+  {
+   "seed": 10018,
+   "success": false,
+   "reason": "hex_nut: required 2, placed 0",
+   "end_reason": "budget",
+   "steps_used": 1500,
+   "budget": 1500,
+   "attempts": [
+    {
+     "index": 0,
+     "part_type": "hex_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 1,
+     "part_type": "hex_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 2,
+     "part_type": "hex_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 3,
+     "part_type": "hex_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 4,
+     "part_type": "hex_nut",
+     "outcome": "failed",
+     "steps": 245,
+     "judge_calls": 245,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 5,
+     "part_type": "hex_nut",
+     "outcome": "budget",
+     "steps": 55,
+     "judge_calls": 56,
+     "truth_done_at_stop": false
+    }
+   ],
+   "judge": {
+    "n": 1500,
+    "agree": 1500,
+    "premature_done": 0,
+    "false_failed": 0,
+    "confusion": {
+     "in_progress->in_progress": 1499,
+     "failed->failed": 1
+    },
+    "mean_latency_s": 7.8e-05,
+    "errors": 0
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "hex_nut",
+      "quantity": 2
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 hex nuts and 1 gear ring in the tray.",
+    "seed": 10018
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "hex_nut",
+      "quantity": 2
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 hex nuts and 1 gear ring in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "episode_dir": "runs/eval_v2_oracle/episodes/ep0018_seed10018"
+  },
+  {
+   "seed": 10019,
+   "success": false,
+   "reason": "dome_nut: required 1, placed 0; spacer_ring: required 3, placed 1; gear_ring: required 2, placed 1",
+   "end_reason": "budget",
+   "steps_used": 2400,
+   "budget": 2400,
+   "attempts": [
+    {
+     "index": 0,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 1,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 2,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 3,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 4,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 5,
+     "part_type": "dome_nut",
+     "outcome": "failed",
+     "steps": 216,
+     "judge_calls": 216,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 6,
+     "part_type": "dome_nut",
+     "outcome": "failed",
+     "steps": 83,
+     "judge_calls": 83,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 7,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 8,
+     "part_type": "dome_nut",
+     "outcome": "timeout",
+     "steps": 300,
+     "judge_calls": 301,
+     "truth_done_at_stop": false
+    },
+    {
+     "index": 9,
+     "part_type": "dome_nut",
+     "outcome": "budget",
+     "steps": 1,
+     "judge_calls": 2,
+     "truth_done_at_stop": false
+    }
+   ],
+   "judge": {
+    "n": 2400,
+    "agree": 2400,
+    "premature_done": 0,
+    "false_failed": 0,
+    "confusion": {
+     "in_progress->in_progress": 2398,
+     "failed->failed": 2
+    },
+    "mean_latency_s": 0.0010833333333333333,
+    "errors": 0
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "dome_nut",
+      "quantity": 1
+     },
+     {
+      "part_type": "spacer_ring",
+      "quantity": 3
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 1 dome nut, 3 spacer rings and 2 gear rings in the tray.",
+    "seed": 10019
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "dome_nut",
+      "quantity": 1
+     },
+     {
+      "part_type": "spacer_ring",
+      "quantity": 3
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 1 dome nut, 3 spacer rings and 2 gear rings in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "episode_dir": "runs/eval_v2_oracle/episodes/ep0019_seed10019"
+  }
+ ]
+}

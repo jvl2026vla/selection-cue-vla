@@ -1,0 +1,15 @@
+# 큰 파일은 Hugging Face에 있음 (README "학습 데이터와 체크포인트 받기")
+data/
+outputs/
+runs/
+checkpoints/
+weights/
+*.safetensors
+*.pt
+*.mp4
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+taska/assets/_generated/
+MUJOCO_LOG.TXT

@@ -1,0 +1,99 @@
+{
+ "ckpt": "outputs/smolvla_taska_v3hl/checkpoints/last/pretrained_model",
+ "n_scenes": 30,
+ "seed": 20000,
+ "highlight": true,
+ "target_type": {
+  "n": 85,
+  "of": 85,
+  "match": 47,
+  "match_rate": 0.5529411764705883,
+  "chance_rate": 0.3529411764705882,
+  "confusion_instructed_x_got": {
+   "dome_nut": {
+    "dome_nut": 13,
+    "flange_nut": 3,
+    "gear_ring": 1,
+    "hex_nut": 2,
+    "spacer_ring": 5
+   },
+   "flange_nut": {
+    "dome_nut": 1,
+    "flange_nut": 10,
+    "gear_ring": 1,
+    "hex_nut": 4,
+    "spacer_ring": 1
+   },
+   "gear_ring": {
+    "dome_nut": 4,
+    "flange_nut": 0,
+    "gear_ring": 8,
+    "hex_nut": 0,
+    "spacer_ring": 1
+   },
+   "hex_nut": {
+    "dome_nut": 2,
+    "flange_nut": 4,
+    "gear_ring": 0,
+    "hex_nut": 9,
+    "spacer_ring": 1
+   },
+   "spacer_ring": {
+    "dome_nut": 1,
+    "flange_nut": 3,
+    "gear_ring": 2,
+    "hex_nut": 2,
+    "spacer_ring": 7
+   }
+  }
+ },
+ "lifted_type": {
+  "n": 39,
+  "of": 85,
+  "match": 20,
+  "match_rate": 0.5128205128205128,
+  "chance_rate": 0.3437728937728937,
+  "confusion_instructed_x_got": {
+   "dome_nut": {
+    "dome_nut": 3,
+    "flange_nut": 1,
+    "gear_ring": 0,
+    "hex_nut": 3,
+    "spacer_ring": 3
+   },
+   "flange_nut": {
+    "dome_nut": 0,
+    "flange_nut": 6,
+    "gear_ring": 0,
+    "hex_nut": 2,
+    "spacer_ring": 0
+   },
+   "gear_ring": {
+    "dome_nut": 1,
+    "flange_nut": 0,
+    "gear_ring": 2,
+    "hex_nut": 3,
+    "spacer_ring": 1
+   },
+   "hex_nut": {
+    "dome_nut": 1,
+    "flange_nut": 0,
+    "gear_ring": 0,
+    "hex_nut": 4,
+    "spacer_ring": 1
+   },
+   "spacer_ring": {
+    "dome_nut": 1,
+    "flange_nut": 1,
+    "gear_ring": 0,
+    "hex_nut": 1,
+    "spacer_ring": 5
+   }
+  }
+ },
+ "scene_consistency": {
+  "n": 27,
+  "same_target_for_all_instructions": 12,
+  "identical_close_xy_for_all_instructions": 0
+ }
+}

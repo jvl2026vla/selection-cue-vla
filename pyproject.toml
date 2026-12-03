@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taska"
+version = "0.1.0"
+description = "Task A (part sorting) MuJoCo/robosuite environment for SmolVLA evaluation"
+requires-python = ">=3.12"
+dependencies = [
+  "numpy",
+  "pyyaml",
+  "gymnasium>=1.1",
+  "robosuite==1.4.0",
+  "mujoco>=3.0,<3.9",
+  "imageio[ffmpeg]",
+  "Pillow",
+]
+
+[project.optional-dependencies]
+vla = ["lerobot[smolvla]"]
+vlm = ["transformers>=4.49", "accelerate", "torch"]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["taska*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: long-running simulation tests"]

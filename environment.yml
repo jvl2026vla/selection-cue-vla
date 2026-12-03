@@ -1,0 +1,29 @@
+# Isolated environment for Task A + SmolVLA.  Does NOT touch openvla-oft / openvla-oft-plus.
+#   conda env create -f environment.yml
+#   conda activate taska
+# (The env used during development was created with:
+#   conda create -n taska python=3.12 -c conda-forge --override-channels
+#   pip install "lerobot[smolvla]" "robosuite==1.4.0" "mujoco>=3.0,<3.9" -e . )
+name: taska
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - lerobot[smolvla]
+      - datasets>=4.8.0,<5        # lerobot[dataset] pieces needed by LeRobotDataset (writer/loader)
+      - pandas>=2,<3
+      - pyarrow>=21,<30
+      - jsonlines>=4,<5
+      - av>=15,<16                # video encoding; av 18 breaks lerobot 0.6.1
+      - robosuite==1.4.0
+      - mujoco>=3.0,<3.9
+      - gymnasium>=1.1
+      - pyyaml
+      - imageio[ffmpeg]
+      - Pillow
+      - transformers>=4.49        # Qwen2.5-VL monitor reader (already pulled in by lerobot)
+      - accelerate
+      - pytest
+      - -e .

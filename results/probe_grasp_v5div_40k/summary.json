@@ -1,0 +1,144 @@
+{
+ "ckpt": "outputs/smolvla_taska_v5div_vis_from20k/checkpoints/020000/pretrained_model",
+ "n_scenes": 30,
+ "seed": 20000,
+ "phase": "grasp",
+ "target_type": {
+  "n": 82,
+  "of": 85,
+  "match": 60,
+  "match_rate": 0.7317073170731707,
+  "chance_rate": 0.35910278745644597,
+  "confusion_instructed_x_got": {
+   "dome_nut": {
+    "dome_nut": 15,
+    "flange_nut": 3,
+    "gear_ring": 3,
+    "hex_nut": 1,
+    "spacer_ring": 2
+   },
+   "flange_nut": {
+    "dome_nut": 2,
+    "flange_nut": 10,
+    "gear_ring": 1,
+    "hex_nut": 1,
+    "spacer_ring": 3
+   },
+   "gear_ring": {
+    "dome_nut": 0,
+    "flange_nut": 1,
+    "gear_ring": 11,
+    "hex_nut": 0,
+    "spacer_ring": 0
+   },
+   "hex_nut": {
+    "dome_nut": 1,
+    "flange_nut": 0,
+    "gear_ring": 1,
+    "hex_nut": 13,
+    "spacer_ring": 0
+   },
+   "spacer_ring": {
+    "dome_nut": 1,
+    "flange_nut": 0,
+    "gear_ring": 2,
+    "hex_nut": 0,
+    "spacer_ring": 11
+   }
+  }
+ },
+ "lifted_type": {
+  "n": 0,
+  "of": 85,
+  "match": 0,
+  "match_rate": null,
+  "chance_rate": null,
+  "confusion_instructed_x_got": {
+   "dome_nut": {
+    "dome_nut": 0,
+    "flange_nut": 0,
+    "gear_ring": 0,
+    "hex_nut": 0,
+    "spacer_ring": 0
+   },
+   "flange_nut": {
+    "dome_nut": 0,
+    "flange_nut": 0,
+    "gear_ring": 0,
+    "hex_nut": 0,
+    "spacer_ring": 0
+   },
+   "gear_ring": {
+    "dome_nut": 0,
+    "flange_nut": 0,
+    "gear_ring": 0,
+    "hex_nut": 0,
+    "spacer_ring": 0
+   },
+   "hex_nut": {
+    "dome_nut": 0,
+    "flange_nut": 0,
+    "gear_ring": 0,
+    "hex_nut": 0,
+    "spacer_ring": 0
+   },
+   "spacer_ring": {
+    "dome_nut": 0,
+    "flange_nut": 0,
+    "gear_ring": 0,
+    "hex_nut": 0,
+    "spacer_ring": 0
+   }
+  }
+ },
+ "held_type": {
+  "n": 33,
+  "of": 85,
+  "match": 27,
+  "match_rate": 0.8181818181818182,
+  "chance_rate": 0.3596681096681097,
+  "confusion_instructed_x_got": {
+   "dome_nut": {
+    "dome_nut": 5,
+    "flange_nut": 0,
+    "gear_ring": 1,
+    "hex_nut": 0,
+    "spacer_ring": 0
+   },
+   "flange_nut": {
+    "dome_nut": 1,
+    "flange_nut": 4,
+    "gear_ring": 0,
+    "hex_nut": 0,
+    "spacer_ring": 1
+   },
+   "gear_ring": {
+    "dome_nut": 0,
+    "flange_nut": 1,
+    "gear_ring": 4,
+    "hex_nut": 0,
+    "spacer_ring": 0
+   },
+   "hex_nut": {
+    "dome_nut": 1,
+    "flange_nut": 0,
+    "gear_ring": 0,
+    "hex_nut": 11,
+    "spacer_ring": 0
+   },
+   "spacer_ring": {
+    "dome_nut": 0,
+    "flange_nut": 0,
+    "gear_ring": 1,
+    "hex_nut": 0,
+    "spacer_ring": 3
+   }
+  }
+ },
+ "scene_consistency": {
+  "n": 27,
+  "same_target_for_all_instructions": 2,
+  "identical_close_xy_for_all_instructions": 0
+ },
+ "elapsed_s": 1191.019516468048
+}

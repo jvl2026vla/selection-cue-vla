@@ -1,0 +1,45 @@
+# Competition-size parts (2026-10-08): configs/default.yaml with the parts of the competition spec (parts.COMP_CATALOG:
+# 3D-printed PLA, grey, outer 100 mm / thickness 50 mm / hole 50 mm, <= 300 g) grasped at the rim (one finger in the
+# hole), a box and tray sized for a 2 x 3 grid of them, scene variety and oracle heights adapted to 5 cm tall parts.
+# Overlay: only the values that differ from the base are listed (dicts merge key by key, lists and scalars replace).
+base: default.yaml
+
+scene:
+  box:
+    xy: [-0.05, -0.17]          # 3 cm toward the middle, the near column of 10 cm parts stays in the front view
+    inner_size: [0.36, 0.25]    # 2 x 3 grid of 100 mm parts at 0.11 m pitch, 2 cm to the walls
+    placement_margin: 0.015     # min distance from part bbox to inner walls at spawn
+    footprint: circle           # random layout keeps parts apart by their radius (default aabb: rotated boxes)
+    layout_grid: {x: [-0.11, 0.11], y: [-0.055, 0.055], shift: 2, lines: 2, cells: 3}   # 2 x 3
+  tray:
+    xy: [-0.05, 0.17]           # mirrors the box
+    inner_size: [0.36, 0.25]    # room for 6 parts
+
+parts:
+  catalog: comp               # competition-size parts (sim = the ~2.5x enlarged real-size parts)
+
+camera:
+  # the LIBERO front camera pulled back from 0.78 m to 1.0 m from its target and tilted from 45 to 55 deg down
+  # (the instruction monitor stays out of the frame), aimed 3 cm toward the box: the whole 2 x 3 box and the tray, and
+  # also a 3 x 4 box (0.47 x 0.34 m), are in view
+  agentview_preset: comp_front
+  presets:
+    comp_front: {pos: [0.524, -0.03, 1.619], target: [-0.05, -0.03, 0.80], fovy: 45}
+
+command:
+  max_total: 4                # the box holds 6 parts (command + distractors)
+
+randomization:
+  lighting_ranges:
+    metal_specular: [0.05, 0.3]          # matte PLA
+    metal_shininess: [0.05, 0.3]
+  dense: {extra_parts: [1, 4], gap: [0.005, 0.03], margin: [0.01, 0.02], similar_prob: 0.5}   # <= 6 parts fit
+  grid: {lines: [2], cells: [3], fill: [0.67, 1.0], margin: [0.01, 0.02], similar_prob: 0.5}
+
+highlight:
+  yolo: {weights: outputs/yolo_parts_comp/train/weights/best.pt, imgsz: 512, conf: 0.4, device: null}   # comp parts
+
+oracle:
+  # motion variety for 5 cm tall parts: hover / lift / transport heights keep a carried part >= 3 cm above the
+  # other parts' tops, the release (part bottom above the tray floor) stays low so the heavier parts land upright
+  diversify: {push_prob: 0.25, hover: [0.12, 0.17], place_hover: [0.01, 0.04]}

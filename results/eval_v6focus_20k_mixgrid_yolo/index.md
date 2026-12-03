@@ -1,0 +1,16 @@
+# eval_v6focus_20k_mixgrid_yolo
+
+명령 성공 6/10
+
+| 에피소드 | 결과 | 옮긴 부품 | 명령 | 시도 결과 | 판정 이유 | 영상 |
+|---|---|---|---|---|---|---|
+| ep0000_seed30000 | 성공 | 4/4 | Put 3 dome nuts and 1 flange nut in the tray. | 집기 실패 1, 완료 4, 집기 시간 초과 1 | ok | [영상](videos/ep0000_seed30000_SUCCESS_placed4of4_dome_nut3-flange_nut1.mp4) |
+| ep0001_seed30001 | 성공 | 4/4 | Put 2 gear rings and 2 dome nuts in the tray. | 집기 실패 4, 들어올리기 실패 2, 완료 4, 집기 시간 초과 2 | ok | [영상](videos/ep0001_seed30001_SUCCESS_placed4of4_gear_ring2-dome_nut2.mp4) |
+| ep0002_seed30002 | 성공 | 3/3 | Put 2 hex nuts and 1 dome nut in the tray. | 집기 실패 3, 완료 3 | ok | [영상](videos/ep0002_seed30002_SUCCESS_placed3of3_hex_nut2-dome_nut1.mp4) |
+| ep0003_seed30003 | 실패 | 4/5 | Put 1 spacer ring, 3 hex nuts and 1 gear ring in the tray. | 집기 실패 7, 집기 시간 초과 2, 완료 4, 집기 한도 초과 1 | gear_ring: required 1, placed 0 | [영상](videos/ep0003_seed30003_FAIL_placed4of5_spacer_ring1-hex_nut3-gear_ring1.mp4) |
+| ep0004_seed30004 | 실패 | 2/3 | Put 3 spacer rings in the tray. | 집기 실패 10, 집기 시간 초과 1, 완료 2 | spacer_ring: required 3, placed 2 | [영상](videos/ep0004_seed30004_FAIL_placed2of3_spacer_ring3.mp4) |
+| ep0005_seed30005 | 성공 | 3/3 | Put 3 spacer rings in the tray. | 집기 실패 7, 완료 2, 집기 시간 초과 2, 옮겨 놓기 한도 초과 1 | ok | [영상](videos/ep0005_seed30005_SUCCESS_placed3of3_spacer_ring3.mp4) |
+| ep0006_seed30006 | 실패 | 0/3 | Put 3 gear rings in the tray. | 집기 시간 초과 3, 들어올리기 실패 1, 집기 실패 5, 집기 한도 초과 1 | gear_ring: required 3, placed 0 | [영상](videos/ep0006_seed30006_FAIL_placed0of3_gear_ring3.mp4) |
+| ep0007_seed30007 | 실패 | 1/4 | Put 2 gear rings and 2 flange nuts in the tray. | 집기 실패 10, 완료 1, 들어올리기 실패 2, 집기 한도 초과 1 | gear_ring: required 2, placed 1; flange_nut: required 2, placed 0 | [영상](videos/ep0007_seed30007_FAIL_placed1of4_gear_ring2-flange_nut2.mp4) |
+| ep0008_seed30008 | 성공 | 4/4 | Put 2 dome nuts, 1 gear ring and 1 spacer ring in the tray. | 완료 4, 집기 실패 5 | ok | [영상](videos/ep0008_seed30008_SUCCESS_placed4of4_dome_nut2-gear_ring1-spacer_ring1.mp4) |
+| ep0009_seed30009 | 성공 | 5/5 | Put 2 flange nuts, 2 hex nuts and 1 dome nut in the tray. | 집기 실패 3, 완료 5, 집기 시간 초과 1 | ok | [영상](videos/ep0009_seed30009_SUCCESS_placed5of5_flange_nut2-hex_nut2-dome_nut1.mp4) |

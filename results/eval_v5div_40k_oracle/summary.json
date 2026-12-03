@@ -1,0 +1,7703 @@
+{
+ "n_episodes": 20,
+ "orchestrator": "oracle",
+ "judge": "oracle",
+ "latency_s": null,
+ "command_success_rate": 0.2,
+ "end_reasons": {
+  "judged_all_done": 4,
+  "budget": 16
+ },
+ "mean_steps_used": 1548.85,
+ "attempts": {
+  "n": 158,
+  "outcomes": {
+   "done": 37,
+   "grasp_budget": 7,
+   "grasp_failed": 61,
+   "grasp_timeout": 47,
+   "lift_failed": 1,
+   "place_budget": 3,
+   "place_failed": 2
+  },
+  "truth_done_at_stop": 33
+ },
+ "verdicts": {
+  "n": 18145,
+  "agree": 18145,
+  "premature_done": 0,
+  "false_failed": 0,
+  "errors": 0
+ },
+ "monitor_read": {
+  "n": 20,
+  "exact": 20,
+  "exact_rate": 1.0,
+  "type_set_rate": 1.0,
+  "pair_precision": 1.0,
+  "pair_recall": 1.0,
+  "parse_failures": 0
+ },
+ "per_part_type": {
+  "gear_ring": {
+   "attempts": 38,
+   "judged_done": 7,
+   "truth_done": 6
+  },
+  "dome_nut": {
+   "attempts": 28,
+   "judged_done": 8,
+   "truth_done": 7
+  },
+  "flange_nut": {
+   "attempts": 22,
+   "judged_done": 6,
+   "truth_done": 6
+  },
+  "spacer_ring": {
+   "attempts": 47,
+   "judged_done": 9,
+   "truth_done": 8
+  },
+  "hex_nut": {
+   "attempts": 23,
+   "judged_done": 7,
+   "truth_done": 6
+  }
+ },
+ "elapsed_s": 3484.711376428604,
+ "episodes": [
+  {
+   "seed": 10000,
+   "success": false,
+   "reason": "gear_ring: required 2, placed 0; spacer_ring: required 3, placed 0",
+   "end_reason": "budget",
+   "steps_used": 2185,
+   "budget": 2100,
+   "attempts": [
+    {
+     "index": 0,
+     "part_index": 0,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 146,
+       "judge_calls": 136,
+       "truth_at_stop": "failed",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0079,
+       "target_step": 134,
+       "held_types": [
+        "spacer_ring"
+       ]
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 232,
+     "truth_done_at_stop": false,
+     "home_steps": 86
+    },
+    {
+     "index": 1,
+     "part_index": 0,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "gear_ring_1",
+       "target_type": "gear_ring",
+       "target_dist": 0.0756,
+       "target_step": 171,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 299,
+     "truth_done_at_stop": false,
+     "home_steps": 99
+    },
+    {
+     "index": 2,
+     "part_index": 0,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "gear_ring_1",
+       "target_type": "gear_ring",
+       "target_dist": 0.1192,
+       "target_step": 118,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 265,
+     "truth_done_at_stop": false,
+     "home_steps": 65
+    },
+    {
+     "index": 3,
+     "part_index": 0,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 189,
+       "judge_calls": 179,
+       "truth_at_stop": "in_progress",
+       "target": "gear_ring_1",
+       "target_type": "gear_ring",
+       "target_dist": 0.0739,
+       "target_step": 144,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 288,
+     "truth_done_at_stop": false,
+     "home_steps": 99
+    },
+    {
+     "index": 4,
+     "part_index": 0,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 313,
+     "truth_done_at_stop": false,
+     "home_steps": 113
+    },
+    {
+     "index": 5,
+     "part_index": 0,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 55,
+       "judge_calls": 45,
+       "truth_at_stop": "failed",
+       "target": "gear_ring_1",
+       "target_type": "gear_ring",
+       "target_dist": 0.0114,
+       "target_step": 40,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 107,
+     "truth_done_at_stop": false,
+     "home_steps": 52
+    },
+    {
+     "index": 6,
+     "part_index": 0,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "gear_ring_1",
+       "target_type": "gear_ring",
+       "target_dist": 0.0366,
+       "target_step": 150,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 294,
+     "truth_done_at_stop": false,
+     "home_steps": 94
+    },
+    {
+     "index": 7,
+     "part_index": 0,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 46,
+       "judge_calls": 36,
+       "truth_at_stop": "done",
+       "target": "gear_ring_1",
+       "target_type": "gear_ring",
+       "target_dist": 0.0133,
+       "target_step": 36,
+       "held_types": [
+        "gear_ring"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "failed",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "failed"
+      }
+     ],
+     "outcome": "lift_failed",
+     "steps": 98,
+     "truth_done_at_stop": false,
+     "home_steps": 41
+    },
+    {
+     "index": 8,
+     "part_index": 0,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "gear_ring_1",
+       "target_type": "gear_ring",
+       "target_dist": 0.0041,
+       "target_step": 79,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 289,
+     "truth_done_at_stop": false,
+     "home_steps": 89
+    }
+   ],
+   "judge": {
+    "n": 1347,
+    "agree": 1347,
+    "premature_done": 0,
+    "false_failed": 0,
+    "errors": 0,
+    "mean_latency_s": 0.0004884929472902747,
+    "model_calls": 1347,
+    "by_phase": {
+     "grasp": {
+      "n": 1346,
+      "agree": 1346,
+      "confusion": {
+       "in_progress->in_progress": 1342,
+       "failed->failed": 3,
+       "done->done": 1
+      },
+      "model_calls": 1346,
+      "called_confusion": {
+       "in_progress->in_progress": 1342,
+       "failed->failed": 3,
+       "done->done": 1
+      },
+      "mean_latency_s": 0.0004858841010401189
+     },
+     "lift": {
+      "n": 1,
+      "agree": 1,
+      "confusion": {
+       "failed->failed": 1
+      },
+      "model_calls": 1,
+      "called_confusion": {
+       "failed->failed": 1
+      },
+      "mean_latency_s": 0.004
+     },
+     "place": {
+      "n": 0,
+      "agree": 0,
+      "confusion": {},
+      "model_calls": 0,
+      "called_confusion": {},
+      "mean_latency_s": 0.0
+     }
+    }
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "gear_ring",
+      "quantity": 2
+     },
+     {
+      "part_type": "spacer_ring",
+      "quantity": 3
+     }
+    ],
+    "instruction_text": "Put 2 gear rings and 3 spacer rings in the tray.",
+    "seed": 10000
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "gear_ring",
+      "quantity": 2
+     },
+     {
+      "part_type": "spacer_ring",
+      "quantity": 3
+     }
+    ],
+    "instruction_text": "Put 2 gear rings and 3 spacer rings in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "plan": {
+    "planner": "fixed",
+    "steps": [
+     {
+      "part_type": "gear_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     }
+    ],
+    "raw_text": "",
+    "error": null,
+    "fallback": false
+   },
+   "episode_dir": "runs/eval_v5div_40k_oracle/episodes/ep0000_seed10000"
+  },
+  {
+   "seed": 10001,
+   "success": false,
+   "reason": "spacer_ring: required 1, placed 0",
+   "end_reason": "budget",
+   "steps_used": 1838,
+   "budget": 1800,
+   "attempts": [
+    {
+     "index": 0,
+     "part_index": 0,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 134,
+       "judge_calls": 124,
+       "truth_at_stop": "failed",
+       "target": "dome_nut_1",
+       "target_type": "dome_nut",
+       "target_dist": 0.037,
+       "target_step": 72,
+       "held_types": [
+        "spacer_ring"
+       ]
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 234,
+     "truth_done_at_stop": false,
+     "home_steps": 100
+    },
+    {
+     "index": 1,
+     "part_index": 0,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0275,
+       "target_step": 65,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 300,
+     "truth_done_at_stop": false,
+     "home_steps": 100
+    },
+    {
+     "index": 2,
+     "part_index": 0,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 54,
+       "judge_calls": 44,
+       "truth_at_stop": "failed",
+       "target": "dome_nut_1",
+       "target_type": "dome_nut",
+       "target_dist": 0.0065,
+       "target_step": 35,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 94,
+     "truth_done_at_stop": false,
+     "home_steps": 40
+    },
+    {
+     "index": 3,
+     "part_index": 0,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 67,
+       "judge_calls": 57,
+       "truth_at_stop": "done",
+       "target": "dome_nut_0",
+       "target_type": "dome_nut",
+       "target_dist": 0.0213,
+       "target_step": 29,
+       "held_types": [
+        "dome_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 33,
+       "judge_calls": 23,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 148,
+     "truth_done_at_stop": true,
+     "home_steps": 37
+    },
+    {
+     "index": 4,
+     "part_index": 1,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.1013,
+       "target_step": 114,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 293,
+     "truth_done_at_stop": false,
+     "home_steps": 93
+    },
+    {
+     "index": 5,
+     "part_index": 1,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 147,
+       "judge_calls": 137,
+       "truth_at_stop": "failed",
+       "target": "dome_nut_1",
+       "target_type": "dome_nut",
+       "target_dist": 0.0187,
+       "target_step": 38,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 202,
+     "truth_done_at_stop": false,
+     "home_steps": 55
+    },
+    {
+     "index": 6,
+     "part_index": 1,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 297,
+     "truth_done_at_stop": false,
+     "home_steps": 97
+    },
+    {
+     "index": 7,
+     "part_index": 1,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 64,
+       "judge_calls": 54,
+       "truth_at_stop": "done",
+       "target": "dome_nut_1",
+       "target_type": "dome_nut",
+       "target_dist": 0.0031,
+       "target_step": 50,
+       "held_types": [
+        "dome_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 33,
+       "judge_calls": 23,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 154,
+     "truth_done_at_stop": true,
+     "home_steps": 46
+    },
+    {
+     "index": 8,
+     "part_index": 2,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 36,
+       "judge_calls": 26,
+       "truth_at_stop": "done",
+       "target": "flange_nut_0",
+       "target_type": "flange_nut",
+       "target_dist": 0.0087,
+       "target_step": 32,
+       "held_types": [
+        "flange_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "budget",
+       "steps": 31,
+       "judge_calls": 22,
+       "truth_at_stop": "in_progress"
+      }
+     ],
+     "outcome": "place_budget",
+     "steps": 116,
+     "truth_done_at_stop": false,
+     "home_steps": 38
+    }
+   ],
+   "judge": {
+    "n": 1082,
+    "agree": 1082,
+    "premature_done": 0,
+    "false_failed": 0,
+    "errors": 0,
+    "mean_latency_s": 0.0015914972273567472,
+    "model_calls": 1082,
+    "by_phase": {
+     "grasp": {
+      "n": 1012,
+      "agree": 1012,
+      "confusion": {
+       "in_progress->in_progress": 1006,
+       "failed->failed": 3,
+       "done->done": 3
+      },
+      "model_calls": 1012,
+      "called_confusion": {
+       "in_progress->in_progress": 1006,
+       "failed->failed": 3,
+       "done->done": 3
+      },
+      "mean_latency_s": 0.0011758893280632413
+     },
+     "lift": {
+      "n": 3,
+      "agree": 3,
+      "confusion": {
+       "done->done": 3
+      },
+      "model_calls": 3,
+      "called_confusion": {
+       "done->done": 3
+      },
+      "mean_latency_s": 0.005999999999999999
+     },
+     "place": {
+      "n": 67,
+      "agree": 67,
+      "confusion": {
+       "in_progress->in_progress": 65,
+       "done->done": 2
+      },
+      "model_calls": 67,
+      "called_confusion": {
+       "in_progress->in_progress": 65,
+       "done->done": 2
+      },
+      "mean_latency_s": 0.0076716417910447764
+     }
+    }
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "dome_nut",
+      "quantity": 2
+     },
+     {
+      "part_type": "flange_nut",
+      "quantity": 1
+     },
+     {
+      "part_type": "spacer_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 dome nuts, 1 flange nut and 1 spacer ring in the tray.",
+    "seed": 10001
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "dome_nut",
+      "quantity": 2
+     },
+     {
+      "part_type": "flange_nut",
+      "quantity": 1
+     },
+     {
+      "part_type": "spacer_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 dome nuts, 1 flange nut and 1 spacer ring in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "plan": {
+    "planner": "fixed",
+    "steps": [
+     {
+      "part_type": "dome_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     }
+    ],
+    "raw_text": "",
+    "error": null,
+    "fallback": false
+   },
+   "episode_dir": "runs/eval_v5div_40k_oracle/episodes/ep0001_seed10001"
+  },
+  {
+   "seed": 10002,
+   "success": true,
+   "reason": "ok",
+   "end_reason": "judged_all_done",
+   "steps_used": 762,
+   "budget": 1500,
+   "attempts": [
+    {
+     "index": 0,
+     "part_index": 0,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 97,
+       "judge_calls": 87,
+       "truth_at_stop": "failed",
+       "target": "gear_ring_1",
+       "target_type": "gear_ring",
+       "target_dist": 0.0081,
+       "target_step": 89,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 136,
+     "truth_done_at_stop": false,
+     "home_steps": 39
+    },
+    {
+     "index": 1,
+     "part_index": 0,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 66,
+       "judge_calls": 56,
+       "truth_at_stop": "done",
+       "target": "gear_ring_1",
+       "target_type": "gear_ring",
+       "target_dist": 0.0083,
+       "target_step": 59,
+       "held_types": [
+        "gear_ring"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 44,
+       "judge_calls": 34,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 175,
+     "truth_done_at_stop": true,
+     "home_steps": 54
+    },
+    {
+     "index": 2,
+     "part_index": 1,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 146,
+       "judge_calls": 136,
+       "truth_at_stop": "done",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.0187,
+       "target_step": 59,
+       "held_types": [
+        "gear_ring"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 32,
+       "judge_calls": 22,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 233,
+     "truth_done_at_stop": true,
+     "home_steps": 44
+    },
+    {
+     "index": 3,
+     "part_index": 2,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 66,
+       "judge_calls": 56,
+       "truth_at_stop": "failed",
+       "target": "flange_nut_0",
+       "target_type": "flange_nut",
+       "target_dist": 0.0156,
+       "target_step": 58,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 105,
+     "truth_done_at_stop": false,
+     "home_steps": 39
+    },
+    {
+     "index": 4,
+     "part_index": 2,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 39,
+       "judge_calls": 29,
+       "truth_at_stop": "done",
+       "target": "flange_nut_0",
+       "target_type": "flange_nut",
+       "target_dist": 0.0097,
+       "target_step": 30,
+       "held_types": [
+        "flange_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 26,
+       "judge_calls": 16,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 113,
+     "truth_done_at_stop": true,
+     "home_steps": 37
+    }
+   ],
+   "judge": {
+    "n": 439,
+    "agree": 439,
+    "premature_done": 0,
+    "false_failed": 0,
+    "errors": 0,
+    "mean_latency_s": 0.0015671981776765379,
+    "model_calls": 439,
+    "by_phase": {
+     "grasp": {
+      "n": 364,
+      "agree": 364,
+      "confusion": {
+       "in_progress->in_progress": 359,
+       "failed->failed": 2,
+       "done->done": 3
+      },
+      "model_calls": 364,
+      "called_confusion": {
+       "in_progress->in_progress": 359,
+       "failed->failed": 2,
+       "done->done": 3
+      },
+      "mean_latency_s": 0.0009972527472527474
+     },
+     "lift": {
+      "n": 3,
+      "agree": 3,
+      "confusion": {
+       "done->done": 3
+      },
+      "model_calls": 3,
+      "called_confusion": {
+       "done->done": 3
+      },
+      "mean_latency_s": 0.0030000000000000005
+     },
+     "place": {
+      "n": 72,
+      "agree": 72,
+      "confusion": {
+       "in_progress->in_progress": 69,
+       "done->done": 3
+      },
+      "model_calls": 72,
+      "called_confusion": {
+       "in_progress->in_progress": 69,
+       "done->done": 3
+      },
+      "mean_latency_s": 0.004388888888888889
+     }
+    }
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "gear_ring",
+      "quantity": 2
+     },
+     {
+      "part_type": "flange_nut",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 gear rings and 1 flange nut in the tray.",
+    "seed": 10002
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "gear_ring",
+      "quantity": 2
+     },
+     {
+      "part_type": "flange_nut",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 gear rings and 1 flange nut in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "plan": {
+    "planner": "fixed",
+    "steps": [
+     {
+      "part_type": "gear_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     }
+    ],
+    "raw_text": "",
+    "error": null,
+    "fallback": false
+   },
+   "episode_dir": "runs/eval_v5div_40k_oracle/episodes/ep0002_seed10002"
+  },
+  {
+   "seed": 10003,
+   "success": false,
+   "reason": "dome_nut: required 2, placed 0",
+   "end_reason": "budget",
+   "steps_used": 1844,
+   "budget": 1800,
+   "attempts": [
+    {
+     "index": 0,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 34,
+       "judge_calls": 24,
+       "truth_at_stop": "done",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0124,
+       "target_step": 29,
+       "held_types": [
+        "spacer_ring"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 46,
+       "judge_calls": 36,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 127,
+     "truth_done_at_stop": true,
+     "home_steps": 36
+    },
+    {
+     "index": 1,
+     "part_index": 1,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "dome_nut_1",
+       "target_type": "dome_nut",
+       "target_dist": 0.0352,
+       "target_step": 50,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 267,
+     "truth_done_at_stop": false,
+     "home_steps": 67
+    },
+    {
+     "index": 2,
+     "part_index": 1,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.0224,
+       "target_step": 52,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 290,
+     "truth_done_at_stop": false,
+     "home_steps": 90
+    },
+    {
+     "index": 3,
+     "part_index": 1,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 130,
+       "judge_calls": 120,
+       "truth_at_stop": "in_progress",
+       "target": "dome_nut_1",
+       "target_type": "dome_nut",
+       "target_dist": 0.0229,
+       "target_step": 31,
+       "held_types": [
+        "dome_nut"
+       ]
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 221,
+     "truth_done_at_stop": false,
+     "home_steps": 91
+    },
+    {
+     "index": 4,
+     "part_index": 1,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 69,
+       "judge_calls": 59,
+       "truth_at_stop": "failed",
+       "target": "dome_nut_1",
+       "target_type": "dome_nut",
+       "target_dist": 0.0045,
+       "target_step": 64,
+       "held_types": [
+        "dome_nut"
+       ]
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 134,
+     "truth_done_at_stop": false,
+     "home_steps": 65
+    },
+    {
+     "index": 5,
+     "part_index": 1,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 181,
+       "judge_calls": 171,
+       "truth_at_stop": "failed",
+       "target": "dome_nut_1",
+       "target_type": "dome_nut",
+       "target_dist": 0.0041,
+       "target_step": 176,
+       "held_types": [
+        "dome_nut"
+       ]
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 243,
+     "truth_done_at_stop": false,
+     "home_steps": 62
+    },
+    {
+     "index": 6,
+     "part_index": 1,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.0134,
+       "target_step": 162,
+       "held_types": [
+        "gear_ring"
+       ]
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 263,
+     "truth_done_at_stop": false,
+     "home_steps": 63
+    },
+    {
+     "index": 7,
+     "part_index": 1,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 44,
+       "judge_calls": 34,
+       "truth_at_stop": "failed",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.0044,
+       "target_step": 38,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 93,
+     "truth_done_at_stop": false,
+     "home_steps": 49
+    },
+    {
+     "index": 8,
+     "part_index": 1,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 112,
+       "judge_calls": 102,
+       "truth_at_stop": "done",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.0136,
+       "target_step": 70,
+       "held_types": [
+        "gear_ring"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 33,
+       "judge_calls": 23,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 206,
+     "truth_done_at_stop": true,
+     "home_steps": 50
+    }
+   ],
+   "judge": {
+    "n": 1141,
+    "agree": 1141,
+    "premature_done": 0,
+    "false_failed": 0,
+    "errors": 0,
+    "mean_latency_s": 0.0016511831726555655,
+    "model_calls": 1141,
+    "by_phase": {
+     "grasp": {
+      "n": 1080,
+      "agree": 1080,
+      "confusion": {
+       "in_progress->in_progress": 1074,
+       "done->done": 2,
+       "failed->failed": 4
+      },
+      "model_calls": 1080,
+      "called_confusion": {
+       "in_progress->in_progress": 1074,
+       "done->done": 2,
+       "failed->failed": 4
+      },
+      "mean_latency_s": 0.001414814814814815
+     },
+     "lift": {
+      "n": 2,
+      "agree": 2,
+      "confusion": {
+       "done->done": 2
+      },
+      "model_calls": 2,
+      "called_confusion": {
+       "done->done": 2
+      },
+      "mean_latency_s": 0.006
+     },
+     "place": {
+      "n": 59,
+      "agree": 59,
+      "confusion": {
+       "in_progress->in_progress": 57,
+       "done->done": 2
+      },
+      "model_calls": 59,
+      "called_confusion": {
+       "in_progress->in_progress": 57,
+       "done->done": 2
+      },
+      "mean_latency_s": 0.0058305084745762705
+     }
+    }
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "spacer_ring",
+      "quantity": 1
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     },
+     {
+      "part_type": "dome_nut",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 1 spacer ring, 1 gear ring and 2 dome nuts in the tray.",
+    "seed": 10003
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "spacer_ring",
+      "quantity": 1
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     },
+     {
+      "part_type": "dome_nut",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 1 spacer ring, 1 gear ring and 2 dome nuts in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "plan": {
+    "planner": "fixed",
+    "steps": [
+     {
+      "part_type": "spacer_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     }
+    ],
+    "raw_text": "",
+    "error": null,
+    "fallback": false
+   },
+   "episode_dir": "runs/eval_v5div_40k_oracle/episodes/ep0003_seed10003"
+  },
+  {
+   "seed": 10004,
+   "success": false,
+   "reason": "flange_nut: required 3, placed 1; gear_ring: required 1, placed 0",
+   "end_reason": "budget",
+   "steps_used": 2436,
+   "budget": 2400,
+   "attempts": [
+    {
+     "index": 0,
+     "part_index": 0,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 43,
+       "judge_calls": 33,
+       "truth_at_stop": "failed",
+       "target": "dome_nut_0",
+       "target_type": "dome_nut",
+       "target_dist": 0.0145,
+       "target_step": 37,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 100,
+     "truth_done_at_stop": false,
+     "home_steps": 57
+    },
+    {
+     "index": 1,
+     "part_index": 0,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "dome_nut_0",
+       "target_type": "dome_nut",
+       "target_dist": 0.0117,
+       "target_step": 30,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 298,
+     "truth_done_at_stop": false,
+     "home_steps": 98
+    },
+    {
+     "index": 2,
+     "part_index": 0,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 191,
+       "judge_calls": 181,
+       "truth_at_stop": "failed",
+       "target": "dome_nut_1",
+       "target_type": "dome_nut",
+       "target_dist": 0.0381,
+       "target_step": 40,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 291,
+     "truth_done_at_stop": false,
+     "home_steps": 100
+    },
+    {
+     "index": 3,
+     "part_index": 0,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "dome_nut_1",
+       "target_type": "dome_nut",
+       "target_dist": 0.0084,
+       "target_step": 30,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 296,
+     "truth_done_at_stop": false,
+     "home_steps": 96
+    },
+    {
+     "index": 4,
+     "part_index": 0,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.01,
+       "target_step": 43,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 303,
+     "truth_done_at_stop": false,
+     "home_steps": 103
+    },
+    {
+     "index": 5,
+     "part_index": 0,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 48,
+       "judge_calls": 38,
+       "truth_at_stop": "done",
+       "target": "dome_nut_1",
+       "target_type": "dome_nut",
+       "target_dist": 0.0048,
+       "target_step": 39,
+       "held_types": [
+        "dome_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 37,
+       "judge_calls": 27,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 133,
+     "truth_done_at_stop": true,
+     "home_steps": 37
+    },
+    {
+     "index": 6,
+     "part_index": 1,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 155,
+       "judge_calls": 145,
+       "truth_at_stop": "failed",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.0585,
+       "target_step": 149,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 240,
+     "truth_done_at_stop": false,
+     "home_steps": 85
+    },
+    {
+     "index": 7,
+     "part_index": 1,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 105,
+       "judge_calls": 95,
+       "truth_at_stop": "done",
+       "target": "dome_nut_0",
+       "target_type": "dome_nut",
+       "target_dist": 0.0261,
+       "target_step": 70,
+       "held_types": [
+        "dome_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 34,
+       "judge_calls": 24,
+       "truth_at_stop": "in_progress"
+      }
+     ],
+     "outcome": "done",
+     "steps": 196,
+     "truth_done_at_stop": false,
+     "home_steps": 46
+    },
+    {
+     "index": 8,
+     "part_index": 2,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 94,
+       "judge_calls": 84,
+       "truth_at_stop": "done",
+       "target": "flange_nut_0",
+       "target_type": "flange_nut",
+       "target_dist": 0.0055,
+       "target_step": 88,
+       "held_types": [
+        "flange_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 53,
+       "judge_calls": 43,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 210,
+     "truth_done_at_stop": true,
+     "home_steps": 52
+    },
+    {
+     "index": 9,
+     "part_index": 3,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.1296,
+       "target_step": 134,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 283,
+     "truth_done_at_stop": false,
+     "home_steps": 83
+    },
+    {
+     "index": 10,
+     "part_index": 3,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 39,
+       "judge_calls": 29,
+       "truth_at_stop": "done",
+       "target": "flange_nut_2",
+       "target_type": "flange_nut",
+       "target_dist": 0.0107,
+       "target_step": 30,
+       "held_types": [
+        "flange_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "budget",
+       "steps": 0,
+       "judge_calls": 0,
+       "truth_at_stop": "in_progress"
+      }
+     ],
+     "outcome": "place_budget",
+     "steps": 86,
+     "truth_done_at_stop": false,
+     "home_steps": 36
+    }
+   ],
+   "judge": {
+    "n": 1463,
+    "agree": 1463,
+    "premature_done": 0,
+    "false_failed": 0,
+    "errors": 0,
+    "mean_latency_s": 0.0015290498974709504,
+    "model_calls": 1463,
+    "by_phase": {
+     "grasp": {
+      "n": 1365,
+      "agree": 1365,
+      "confusion": {
+       "in_progress->in_progress": 1358,
+       "failed->failed": 3,
+       "done->done": 4
+      },
+      "model_calls": 1365,
+      "called_confusion": {
+       "in_progress->in_progress": 1358,
+       "failed->failed": 3,
+       "done->done": 4
+      },
+      "mean_latency_s": 0.0010945054945054945
+     },
+     "lift": {
+      "n": 4,
+      "agree": 4,
+      "confusion": {
+       "done->done": 4
+      },
+      "model_calls": 4,
+      "called_confusion": {
+       "done->done": 4
+      },
+      "mean_latency_s": 0.00625
+     },
+     "place": {
+      "n": 94,
+      "agree": 94,
+      "confusion": {
+       "in_progress->in_progress": 91,
+       "done->done": 3
+      },
+      "model_calls": 94,
+      "called_confusion": {
+       "in_progress->in_progress": 91,
+       "done->done": 3
+      },
+      "mean_latency_s": 0.007638297872340425
+     }
+    }
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "dome_nut",
+      "quantity": 2
+     },
+     {
+      "part_type": "flange_nut",
+      "quantity": 3
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 dome nuts, 3 flange nuts and 1 gear ring in the tray.",
+    "seed": 10004
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "dome_nut",
+      "quantity": 2
+     },
+     {
+      "part_type": "flange_nut",
+      "quantity": 3
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 dome nuts, 3 flange nuts and 1 gear ring in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "plan": {
+    "planner": "fixed",
+    "steps": [
+     {
+      "part_type": "dome_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     }
+    ],
+    "raw_text": "",
+    "error": null,
+    "fallback": false
+   },
+   "episode_dir": "runs/eval_v5div_40k_oracle/episodes/ep0004_seed10004"
+  },
+  {
+   "seed": 10005,
+   "success": false,
+   "reason": "spacer_ring: required 1, placed 0",
+   "end_reason": "budget",
+   "steps_used": 908,
+   "budget": 900,
+   "attempts": [
+    {
+     "index": 0,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 35,
+       "judge_calls": 25,
+       "truth_at_stop": "failed",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0079,
+       "target_step": 29,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 75,
+     "truth_done_at_stop": false,
+     "home_steps": 40
+    },
+    {
+     "index": 1,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0989,
+       "target_step": 181,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 292,
+     "truth_done_at_stop": false,
+     "home_steps": 92
+    },
+    {
+     "index": 2,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 86,
+       "judge_calls": 76,
+       "truth_at_stop": "failed",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0265,
+       "target_step": 53,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 157,
+     "truth_done_at_stop": false,
+     "home_steps": 71
+    },
+    {
+     "index": 3,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 45,
+       "judge_calls": 35,
+       "truth_at_stop": "failed",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0169,
+       "target_step": 39,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 84,
+     "truth_done_at_stop": false,
+     "home_steps": 39
+    },
+    {
+     "index": 4,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.1384,
+       "target_step": 141,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 300,
+     "truth_done_at_stop": false,
+     "home_steps": 100
+    }
+   ],
+   "judge": {
+    "n": 516,
+    "agree": 516,
+    "premature_done": 0,
+    "false_failed": 0,
+    "errors": 0,
+    "mean_latency_s": 6.007751937984497e-05,
+    "model_calls": 516,
+    "by_phase": {
+     "grasp": {
+      "n": 516,
+      "agree": 516,
+      "confusion": {
+       "in_progress->in_progress": 513,
+       "failed->failed": 3
+      },
+      "model_calls": 516,
+      "called_confusion": {
+       "in_progress->in_progress": 513,
+       "failed->failed": 3
+      },
+      "mean_latency_s": 6.007751937984497e-05
+     },
+     "lift": {
+      "n": 0,
+      "agree": 0,
+      "confusion": {},
+      "model_calls": 0,
+      "called_confusion": {},
+      "mean_latency_s": 0.0
+     },
+     "place": {
+      "n": 0,
+      "agree": 0,
+      "confusion": {},
+      "model_calls": 0,
+      "called_confusion": {},
+      "mean_latency_s": 0.0
+     }
+    }
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "spacer_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 1 spacer ring in the tray.",
+    "seed": 10005
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "spacer_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 1 spacer ring in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "plan": {
+    "planner": "fixed",
+    "steps": [
+     {
+      "part_type": "spacer_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     }
+    ],
+    "raw_text": "",
+    "error": null,
+    "fallback": false
+   },
+   "episode_dir": "runs/eval_v5div_40k_oracle/episodes/ep0005_seed10005"
+  },
+  {
+   "seed": 10006,
+   "success": false,
+   "reason": "dome_nut: required 3, placed 2",
+   "end_reason": "budget",
+   "steps_used": 1571,
+   "budget": 1500,
+   "attempts": [
+    {
+     "index": 0,
+     "part_index": 0,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 166,
+       "judge_calls": 156,
+       "truth_at_stop": "done",
+       "target": "dome_nut_1",
+       "target_type": "dome_nut",
+       "target_dist": 0.0323,
+       "target_step": 93,
+       "held_types": [
+        "dome_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 55,
+       "judge_calls": 45,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 312,
+     "truth_done_at_stop": true,
+     "home_steps": 80
+    },
+    {
+     "index": 1,
+     "part_index": 1,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 42,
+       "judge_calls": 32,
+       "truth_at_stop": "done",
+       "target": "dome_nut_2",
+       "target_type": "dome_nut",
+       "target_dist": 0.0088,
+       "target_step": 37,
+       "held_types": [
+        "dome_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 33,
+       "judge_calls": 23,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 125,
+     "truth_done_at_stop": true,
+     "home_steps": 39
+    },
+    {
+     "index": 2,
+     "part_index": 2,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 169,
+       "judge_calls": 159,
+       "truth_at_stop": "failed",
+       "target": "dome_nut_0",
+       "target_type": "dome_nut",
+       "target_dist": 0.0163,
+       "target_step": 131,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 249,
+     "truth_done_at_stop": false,
+     "home_steps": 80
+    },
+    {
+     "index": 3,
+     "part_index": 2,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 145,
+       "judge_calls": 135,
+       "truth_at_stop": "failed",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.0674,
+       "target_step": 134,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 228,
+     "truth_done_at_stop": false,
+     "home_steps": 83
+    },
+    {
+     "index": 4,
+     "part_index": 2,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 76,
+       "judge_calls": 66,
+       "truth_at_stop": "failed",
+       "target": "dome_nut_0",
+       "target_type": "dome_nut",
+       "target_dist": 0.0095,
+       "target_step": 66,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 115,
+     "truth_done_at_stop": false,
+     "home_steps": 39
+    },
+    {
+     "index": 5,
+     "part_index": 2,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 70,
+       "judge_calls": 60,
+       "truth_at_stop": "failed",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.013,
+       "target_step": 63,
+       "held_types": [
+        "gear_ring"
+       ]
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 144,
+     "truth_done_at_stop": false,
+     "home_steps": 74
+    },
+    {
+     "index": 6,
+     "part_index": 2,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 72,
+       "judge_calls": 62,
+       "truth_at_stop": "failed",
+       "target": "dome_nut_0",
+       "target_type": "dome_nut",
+       "target_dist": 0.0081,
+       "target_step": 66,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 110,
+     "truth_done_at_stop": false,
+     "home_steps": 38
+    },
+    {
+     "index": 7,
+     "part_index": 2,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 89,
+       "judge_calls": 79,
+       "truth_at_stop": "failed",
+       "target": "dome_nut_0",
+       "target_type": "dome_nut",
+       "target_dist": 0.0147,
+       "target_step": 77,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 128,
+     "truth_done_at_stop": false,
+     "home_steps": 39
+    },
+    {
+     "index": 8,
+     "part_index": 2,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "budget",
+       "steps": 89,
+       "judge_calls": 80,
+       "truth_at_stop": "in_progress",
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_budget",
+     "steps": 160,
+     "truth_done_at_stop": false,
+     "home_steps": 71
+    }
+   ],
+   "judge": {
+    "n": 898,
+    "agree": 898,
+    "premature_done": 0,
+    "false_failed": 0,
+    "errors": 0,
+    "mean_latency_s": 0.0018986636971046777,
+    "model_calls": 898,
+    "by_phase": {
+     "grasp": {
+      "n": 828,
+      "agree": 828,
+      "confusion": {
+       "in_progress->in_progress": 820,
+       "done->done": 2,
+       "failed->failed": 6
+      },
+      "model_calls": 828,
+      "called_confusion": {
+       "in_progress->in_progress": 820,
+       "done->done": 2,
+       "failed->failed": 6
+      },
+      "mean_latency_s": 0.0017777777777777783
+     },
+     "lift": {
+      "n": 2,
+      "agree": 2,
+      "confusion": {
+       "done->done": 2
+      },
+      "model_calls": 2,
+      "called_confusion": {
+       "done->done": 2
+      },
+      "mean_latency_s": 0.003
+     },
+     "place": {
+      "n": 68,
+      "agree": 68,
+      "confusion": {
+       "in_progress->in_progress": 66,
+       "done->done": 2
+      },
+      "model_calls": 68,
+      "called_confusion": {
+       "in_progress->in_progress": 66,
+       "done->done": 2
+      },
+      "mean_latency_s": 0.0033382352941176475
+     }
+    }
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "dome_nut",
+      "quantity": 3
+     }
+    ],
+    "instruction_text": "Put 3 dome nuts in the tray.",
+    "seed": 10006
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "dome_nut",
+      "quantity": 3
+     }
+    ],
+    "instruction_text": "Put 3 dome nuts in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "plan": {
+    "planner": "fixed",
+    "steps": [
+     {
+      "part_type": "dome_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     }
+    ],
+    "raw_text": "",
+    "error": null,
+    "fallback": false
+   },
+   "episode_dir": "runs/eval_v5div_40k_oracle/episodes/ep0006_seed10006"
+  },
+  {
+   "seed": 10007,
+   "success": false,
+   "reason": "flange_nut: required 1, placed 0",
+   "end_reason": "budget",
+   "steps_used": 2135,
+   "budget": 2100,
+   "attempts": [
+    {
+     "index": 0,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "spacer_ring_2",
+       "target_type": "spacer_ring",
+       "target_dist": 0.1106,
+       "target_step": 100,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 300,
+     "truth_done_at_stop": false,
+     "home_steps": 100
+    },
+    {
+     "index": 1,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "spacer_ring_2",
+       "target_type": "spacer_ring",
+       "target_dist": 0.1401,
+       "target_step": 161,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 298,
+     "truth_done_at_stop": false,
+     "home_steps": 98
+    },
+    {
+     "index": 2,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 121,
+       "judge_calls": 111,
+       "truth_at_stop": "failed",
+       "target": "spacer_ring_2",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0184,
+       "target_step": 30,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 166,
+     "truth_done_at_stop": false,
+     "home_steps": 45
+    },
+    {
+     "index": 3,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "spacer_ring_2",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0545,
+       "target_step": 71,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 313,
+     "truth_done_at_stop": false,
+     "home_steps": 113
+    },
+    {
+     "index": 4,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 39,
+       "judge_calls": 29,
+       "truth_at_stop": "failed",
+       "target": "spacer_ring_2",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0616,
+       "target_step": 29,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 87,
+     "truth_done_at_stop": false,
+     "home_steps": 48
+    },
+    {
+     "index": 5,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 84,
+       "judge_calls": 74,
+       "truth_at_stop": "failed",
+       "target": "spacer_ring_2",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0112,
+       "target_step": 38,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 126,
+     "truth_done_at_stop": false,
+     "home_steps": 42
+    },
+    {
+     "index": 6,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 54,
+       "judge_calls": 44,
+       "truth_at_stop": "failed",
+       "target": "spacer_ring_2",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0138,
+       "target_step": 48,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 95,
+     "truth_done_at_stop": false,
+     "home_steps": 41
+    },
+    {
+     "index": 7,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 59,
+       "judge_calls": 49,
+       "truth_at_stop": "done",
+       "target": "spacer_ring_2",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0194,
+       "target_step": 25,
+       "held_types": [
+        "spacer_ring"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 33,
+       "judge_calls": 23,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 139,
+     "truth_done_at_stop": true,
+     "home_steps": 36
+    },
+    {
+     "index": 8,
+     "part_index": 1,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 33,
+       "judge_calls": 23,
+       "truth_at_stop": "failed",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0115,
+       "target_step": 21,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 72,
+     "truth_done_at_stop": false,
+     "home_steps": 39
+    },
+    {
+     "index": 9,
+     "part_index": 1,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 48,
+       "judge_calls": 38,
+       "truth_at_stop": "in_progress",
+       "target": "spacer_ring_1",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0156,
+       "target_step": 35,
+       "held_types": [
+        "spacer_ring"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 29,
+       "judge_calls": 19,
+       "truth_at_stop": "in_progress"
+      }
+     ],
+     "outcome": "done",
+     "steps": 125,
+     "truth_done_at_stop": false,
+     "home_steps": 37
+    },
+    {
+     "index": 10,
+     "part_index": 2,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 37,
+       "judge_calls": 27,
+       "truth_at_stop": "done",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0033,
+       "target_step": 31,
+       "held_types": [
+        "spacer_ring"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 26,
+       "judge_calls": 16,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 109,
+     "truth_done_at_stop": true,
+     "home_steps": 35
+    },
+    {
+     "index": 11,
+     "part_index": 3,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 34,
+       "judge_calls": 24,
+       "truth_at_stop": "failed",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.0133,
+       "target_step": 28,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 73,
+     "truth_done_at_stop": false,
+     "home_steps": 39
+    },
+    {
+     "index": 12,
+     "part_index": 3,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 52,
+       "judge_calls": 42,
+       "truth_at_stop": "done",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.0099,
+       "target_step": 48,
+       "held_types": [
+        "gear_ring"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 45,
+       "judge_calls": 35,
+       "truth_at_stop": "in_progress"
+      }
+     ],
+     "outcome": "done",
+     "steps": 145,
+     "truth_done_at_stop": false,
+     "home_steps": 37
+    },
+    {
+     "index": 13,
+     "part_index": 4,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 40,
+       "judge_calls": 30,
+       "truth_at_stop": "done",
+       "target": "flange_nut_0",
+       "target_type": "flange_nut",
+       "target_dist": 0.0062,
+       "target_step": 35,
+       "held_types": [
+        "flange_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "budget",
+       "steps": 1,
+       "judge_calls": 0,
+       "truth_at_stop": "in_progress"
+      }
+     ],
+     "outcome": "place_budget",
+     "steps": 87,
+     "truth_done_at_stop": false,
+     "home_steps": 35
+    }
+   ],
+   "judge": {
+    "n": 1159,
+    "agree": 1159,
+    "premature_done": 0,
+    "false_failed": 0,
+    "errors": 0,
+    "mean_latency_s": 0.001660051768766178,
+    "model_calls": 1159,
+    "by_phase": {
+     "grasp": {
+      "n": 1061,
+      "agree": 1061,
+      "confusion": {
+       "in_progress->in_progress": 1050,
+       "failed->failed": 6,
+       "done->done": 5
+      },
+      "model_calls": 1061,
+      "called_confusion": {
+       "in_progress->in_progress": 1050,
+       "failed->failed": 6,
+       "done->done": 5
+      },
+      "mean_latency_s": 0.0009745523091423188
+     },
+     "lift": {
+      "n": 5,
+      "agree": 5,
+      "confusion": {
+       "done->done": 5
+      },
+      "model_calls": 5,
+      "called_confusion": {
+       "done->done": 5
+      },
+      "mean_latency_s": 0.0078
+     },
+     "place": {
+      "n": 93,
+      "agree": 93,
+      "confusion": {
+       "in_progress->in_progress": 89,
+       "done->done": 4
+      },
+      "model_calls": 93,
+      "called_confusion": {
+       "in_progress->in_progress": 89,
+       "done->done": 4
+      },
+      "mean_latency_s": 0.009150537634408602
+     }
+    }
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "spacer_ring",
+      "quantity": 3
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     },
+     {
+      "part_type": "flange_nut",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 3 spacer rings, 1 gear ring and 1 flange nut in the tray.",
+    "seed": 10007
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "spacer_ring",
+      "quantity": 3
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     },
+     {
+      "part_type": "flange_nut",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 3 spacer rings, 1 gear ring and 1 flange nut in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "plan": {
+    "planner": "fixed",
+    "steps": [
+     {
+      "part_type": "spacer_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     }
+    ],
+    "raw_text": "",
+    "error": null,
+    "fallback": false
+   },
+   "episode_dir": "runs/eval_v5div_40k_oracle/episodes/ep0007_seed10007"
+  },
+  {
+   "seed": 10008,
+   "success": false,
+   "reason": "flange_nut: required 2, placed 1; spacer_ring: required 1, placed 0",
+   "end_reason": "budget",
+   "steps_used": 1600,
+   "budget": 1500,
+   "attempts": [
+    {
+     "index": 0,
+     "part_index": 0,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 62,
+       "judge_calls": 52,
+       "truth_at_stop": "done",
+       "target": "flange_nut_0",
+       "target_type": "flange_nut",
+       "target_dist": 0.0046,
+       "target_step": 57,
+       "held_types": [
+        "flange_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 39,
+       "judge_calls": 29,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 150,
+     "truth_done_at_stop": true,
+     "home_steps": 38
+    },
+    {
+     "index": 1,
+     "part_index": 1,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "flange_nut_1",
+       "target_type": "flange_nut",
+       "target_dist": 0.1506,
+       "target_step": 129,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 239,
+     "truth_done_at_stop": false,
+     "home_steps": 39
+    },
+    {
+     "index": 2,
+     "part_index": 1,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 79,
+       "judge_calls": 69,
+       "truth_at_stop": "failed",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.1681,
+       "target_step": 31,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 128,
+     "truth_done_at_stop": false,
+     "home_steps": 49
+    },
+    {
+     "index": 3,
+     "part_index": 1,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "flange_nut_1",
+       "target_type": "flange_nut",
+       "target_dist": 0.229,
+       "target_step": 160,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 294,
+     "truth_done_at_stop": false,
+     "home_steps": 94
+    },
+    {
+     "index": 4,
+     "part_index": 1,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.1308,
+       "target_step": 157,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 288,
+     "truth_done_at_stop": false,
+     "home_steps": 88
+    },
+    {
+     "index": 5,
+     "part_index": 1,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 293,
+     "truth_done_at_stop": false,
+     "home_steps": 93
+    },
+    {
+     "index": 6,
+     "part_index": 1,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "budget",
+       "steps": 108,
+       "judge_calls": 99,
+       "truth_at_stop": "in_progress",
+       "target": "flange_nut_1",
+       "target_type": "flange_nut",
+       "target_dist": 0.0888,
+       "target_step": 41,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_budget",
+     "steps": 208,
+     "truth_done_at_stop": false,
+     "home_steps": 100
+    }
+   ],
+   "judge": {
+    "n": 1009,
+    "agree": 1009,
+    "premature_done": 0,
+    "false_failed": 0,
+    "errors": 0,
+    "mean_latency_s": 0.0015520317145688804,
+    "model_calls": 1009,
+    "by_phase": {
+     "grasp": {
+      "n": 979,
+      "agree": 979,
+      "confusion": {
+       "in_progress->in_progress": 977,
+       "done->done": 1,
+       "failed->failed": 1
+      },
+      "model_calls": 979,
+      "called_confusion": {
+       "in_progress->in_progress": 977,
+       "done->done": 1,
+       "failed->failed": 1
+      },
+      "mean_latency_s": 0.0014310520939734425
+     },
+     "lift": {
+      "n": 1,
+      "agree": 1,
+      "confusion": {
+       "done->done": 1
+      },
+      "model_calls": 1,
+      "called_confusion": {
+       "done->done": 1
+      },
+      "mean_latency_s": 0.004
+     },
+     "place": {
+      "n": 29,
+      "agree": 29,
+      "confusion": {
+       "in_progress->in_progress": 28,
+       "done->done": 1
+      },
+      "model_calls": 29,
+      "called_confusion": {
+       "in_progress->in_progress": 28,
+       "done->done": 1
+      },
+      "mean_latency_s": 0.005551724137931036
+     }
+    }
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "flange_nut",
+      "quantity": 2
+     },
+     {
+      "part_type": "spacer_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 flange nuts and 1 spacer ring in the tray.",
+    "seed": 10008
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "flange_nut",
+      "quantity": 2
+     },
+     {
+      "part_type": "spacer_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 flange nuts and 1 spacer ring in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "plan": {
+    "planner": "fixed",
+    "steps": [
+     {
+      "part_type": "flange_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     }
+    ],
+    "raw_text": "",
+    "error": null,
+    "fallback": false
+   },
+   "episode_dir": "runs/eval_v5div_40k_oracle/episodes/ep0008_seed10008"
+  },
+  {
+   "seed": 10009,
+   "success": true,
+   "reason": "ok",
+   "end_reason": "judged_all_done",
+   "steps_used": 1271,
+   "budget": 1800,
+   "attempts": [
+    {
+     "index": 0,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 158,
+       "judge_calls": 148,
+       "truth_at_stop": "failed",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.0103,
+       "target_step": 141,
+       "held_types": [
+        "gear_ring"
+       ]
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 239,
+     "truth_done_at_stop": false,
+     "home_steps": 81
+    },
+    {
+     "index": 1,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 38,
+       "judge_calls": 28,
+       "truth_at_stop": "failed",
+       "target": "spacer_ring_1",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0112,
+       "target_step": 32,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 76,
+     "truth_done_at_stop": false,
+     "home_steps": 38
+    },
+    {
+     "index": 2,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 82,
+       "judge_calls": 72,
+       "truth_at_stop": "done",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0034,
+       "target_step": 74,
+       "held_types": [
+        "spacer_ring"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 40,
+       "judge_calls": 30,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 172,
+     "truth_done_at_stop": true,
+     "home_steps": 39
+    },
+    {
+     "index": 3,
+     "part_index": 1,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 37,
+       "judge_calls": 27,
+       "truth_at_stop": "done",
+       "target": "spacer_ring_1",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0041,
+       "target_step": 32,
+       "held_types": [
+        "spacer_ring"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 29,
+       "judge_calls": 19,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 114,
+     "truth_done_at_stop": true,
+     "home_steps": 37
+    },
+    {
+     "index": 4,
+     "part_index": 2,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 47,
+       "judge_calls": 37,
+       "truth_at_stop": "done",
+       "target": "gear_ring_1",
+       "target_type": "gear_ring",
+       "target_dist": 0.0023,
+       "target_step": 43,
+       "held_types": [
+        "gear_ring"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 34,
+       "judge_calls": 24,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 144,
+     "truth_done_at_stop": true,
+     "home_steps": 52
+    },
+    {
+     "index": 5,
+     "part_index": 3,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 99,
+       "judge_calls": 89,
+       "truth_at_stop": "in_progress",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.057,
+       "target_step": 91,
+       "held_types": [
+        "gear_ring"
+       ]
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 193,
+     "truth_done_at_stop": false,
+     "home_steps": 94
+    },
+    {
+     "index": 6,
+     "part_index": 3,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 60,
+       "judge_calls": 50,
+       "truth_at_stop": "failed",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.0137,
+       "target_step": 54,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 98,
+     "truth_done_at_stop": false,
+     "home_steps": 38
+    },
+    {
+     "index": 7,
+     "part_index": 3,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 115,
+       "judge_calls": 105,
+       "truth_at_stop": "done",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.0155,
+       "target_step": 102,
+       "held_types": [
+        "gear_ring"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 34,
+       "judge_calls": 24,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 235,
+     "truth_done_at_stop": true,
+     "home_steps": 75
+    }
+   ],
+   "judge": {
+    "n": 657,
+    "agree": 657,
+    "premature_done": 0,
+    "false_failed": 0,
+    "errors": 0,
+    "mean_latency_s": 0.0027031963470319637,
+    "model_calls": 657,
+    "by_phase": {
+     "grasp": {
+      "n": 556,
+      "agree": 556,
+      "confusion": {
+       "in_progress->in_progress": 548,
+       "failed->failed": 4,
+       "done->done": 4
+      },
+      "model_calls": 556,
+      "called_confusion": {
+       "in_progress->in_progress": 548,
+       "failed->failed": 4,
+       "done->done": 4
+      },
+      "mean_latency_s": 0.0018687050359712232
+     },
+     "lift": {
+      "n": 4,
+      "agree": 4,
+      "confusion": {
+       "done->done": 4
+      },
+      "model_calls": 4,
+      "called_confusion": {
+       "done->done": 4
+      },
+      "mean_latency_s": 0.00575
+     },
+     "place": {
+      "n": 97,
+      "agree": 97,
+      "confusion": {
+       "in_progress->in_progress": 93,
+       "done->done": 4
+      },
+      "model_calls": 97,
+      "called_confusion": {
+       "in_progress->in_progress": 93,
+       "done->done": 4
+      },
+      "mean_latency_s": 0.007360824742268041
+     }
+    }
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "spacer_ring",
+      "quantity": 2
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 2 spacer rings and 2 gear rings in the tray.",
+    "seed": 10009
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "spacer_ring",
+      "quantity": 2
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 2 spacer rings and 2 gear rings in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "plan": {
+    "planner": "fixed",
+    "steps": [
+     {
+      "part_type": "spacer_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     }
+    ],
+    "raw_text": "",
+    "error": null,
+    "fallback": false
+   },
+   "episode_dir": "runs/eval_v5div_40k_oracle/episodes/ep0009_seed10009"
+  },
+  {
+   "seed": 10010,
+   "success": true,
+   "reason": "ok",
+   "end_reason": "judged_all_done",
+   "steps_used": 342,
+   "budget": 900,
+   "attempts": [
+    {
+     "index": 0,
+     "part_index": 0,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 147,
+       "judge_calls": 137,
+       "truth_at_stop": "failed",
+       "target": "flange_nut_0",
+       "target_type": "flange_nut",
+       "target_dist": 0.1055,
+       "target_step": 141,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 199,
+     "truth_done_at_stop": false,
+     "home_steps": 52
+    },
+    {
+     "index": 1,
+     "part_index": 0,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 62,
+       "judge_calls": 52,
+       "truth_at_stop": "done",
+       "target": "flange_nut_0",
+       "target_type": "flange_nut",
+       "target_dist": 0.0069,
+       "target_step": 45,
+       "held_types": [
+        "flange_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 33,
+       "judge_calls": 23,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 143,
+     "truth_done_at_stop": true,
+     "home_steps": 37
+    }
+   ],
+   "judge": {
+    "n": 213,
+    "agree": 213,
+    "premature_done": 0,
+    "false_failed": 0,
+    "errors": 0,
+    "mean_latency_s": 0.00047417840375586865,
+    "model_calls": 213,
+    "by_phase": {
+     "grasp": {
+      "n": 189,
+      "agree": 189,
+      "confusion": {
+       "in_progress->in_progress": 187,
+       "failed->failed": 1,
+       "done->done": 1
+      },
+      "model_calls": 189,
+      "called_confusion": {
+       "in_progress->in_progress": 187,
+       "failed->failed": 1,
+       "done->done": 1
+      },
+      "mean_latency_s": 0.0001957671957671958
+     },
+     "lift": {
+      "n": 1,
+      "agree": 1,
+      "confusion": {
+       "done->done": 1
+      },
+      "model_calls": 1,
+      "called_confusion": {
+       "done->done": 1
+      },
+      "mean_latency_s": 0.002
+     },
+     "place": {
+      "n": 23,
+      "agree": 23,
+      "confusion": {
+       "in_progress->in_progress": 22,
+       "done->done": 1
+      },
+      "model_calls": 23,
+      "called_confusion": {
+       "in_progress->in_progress": 22,
+       "done->done": 1
+      },
+      "mean_latency_s": 0.002695652173913044
+     }
+    }
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "flange_nut",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 1 flange nut in the tray.",
+    "seed": 10010
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "flange_nut",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 1 flange nut in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "plan": {
+    "planner": "fixed",
+    "steps": [
+     {
+      "part_type": "flange_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     }
+    ],
+    "raw_text": "",
+    "error": null,
+    "fallback": false
+   },
+   "episode_dir": "runs/eval_v5div_40k_oracle/episodes/ep0010_seed10010"
+  },
+  {
+   "seed": 10011,
+   "success": false,
+   "reason": "spacer_ring: required 2, placed 1",
+   "end_reason": "budget",
+   "steps_used": 1547,
+   "budget": 1500,
+   "attempts": [
+    {
+     "index": 0,
+     "part_index": 0,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "dome_nut_0",
+       "target_type": "dome_nut",
+       "target_dist": 0.0442,
+       "target_step": 41,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 249,
+     "truth_done_at_stop": false,
+     "home_steps": 49
+    },
+    {
+     "index": 1,
+     "part_index": 0,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 190,
+       "judge_calls": 180,
+       "truth_at_stop": "done",
+       "target": "dome_nut_0",
+       "target_type": "dome_nut",
+       "target_dist": 0.0033,
+       "target_step": 185,
+       "held_types": [
+        "dome_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 18,
+       "judge_calls": 8,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 258,
+     "truth_done_at_stop": true,
+     "home_steps": 39
+    },
+    {
+     "index": 2,
+     "part_index": 1,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 313,
+     "truth_done_at_stop": false,
+     "home_steps": 113
+    },
+    {
+     "index": 3,
+     "part_index": 1,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 31,
+       "judge_calls": 21,
+       "truth_at_stop": "done",
+       "target": "spacer_ring_1",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0078,
+       "target_step": 26,
+       "held_types": [
+        "spacer_ring"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 39,
+       "judge_calls": 29,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 119,
+     "truth_done_at_stop": true,
+     "home_steps": 38
+    },
+    {
+     "index": 4,
+     "part_index": 2,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.1027,
+       "target_step": 121,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 313,
+     "truth_done_at_stop": false,
+     "home_steps": 113
+    },
+    {
+     "index": 5,
+     "part_index": 2,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.1099,
+       "target_step": 111,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 295,
+     "truth_done_at_stop": false,
+     "home_steps": 95
+    }
+   ],
+   "judge": {
+    "n": 1000,
+    "agree": 1000,
+    "premature_done": 0,
+    "false_failed": 0,
+    "errors": 0,
+    "mean_latency_s": 0.0012390000000000003,
+    "model_calls": 1000,
+    "by_phase": {
+     "grasp": {
+      "n": 961,
+      "agree": 961,
+      "confusion": {
+       "in_progress->in_progress": 959,
+       "done->done": 2
+      },
+      "model_calls": 961,
+      "called_confusion": {
+       "in_progress->in_progress": 959,
+       "done->done": 2
+      },
+      "mean_latency_s": 0.0011498439125910513
+     },
+     "lift": {
+      "n": 2,
+      "agree": 2,
+      "confusion": {
+       "done->done": 2
+      },
+      "model_calls": 2,
+      "called_confusion": {
+       "done->done": 2
+      },
+      "mean_latency_s": 0.0025
+     },
+     "place": {
+      "n": 37,
+      "agree": 37,
+      "confusion": {
+       "in_progress->in_progress": 35,
+       "done->done": 2
+      },
+      "model_calls": 37,
+      "called_confusion": {
+       "in_progress->in_progress": 35,
+       "done->done": 2
+      },
+      "mean_latency_s": 0.0034864864864864865
+     }
+    }
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "dome_nut",
+      "quantity": 1
+     },
+     {
+      "part_type": "spacer_ring",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 1 dome nut and 2 spacer rings in the tray.",
+    "seed": 10011
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "dome_nut",
+      "quantity": 1
+     },
+     {
+      "part_type": "spacer_ring",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 1 dome nut and 2 spacer rings in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "plan": {
+    "planner": "fixed",
+    "steps": [
+     {
+      "part_type": "dome_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     }
+    ],
+    "raw_text": "",
+    "error": null,
+    "fallback": false
+   },
+   "episode_dir": "runs/eval_v5div_40k_oracle/episodes/ep0011_seed10011"
+  },
+  {
+   "seed": 10012,
+   "success": false,
+   "reason": "gear_ring: required 1, placed 0",
+   "end_reason": "budget",
+   "steps_used": 937,
+   "budget": 900,
+   "attempts": [
+    {
+     "index": 0,
+     "part_index": 0,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.1743,
+       "target_step": 50,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 300,
+     "truth_done_at_stop": false,
+     "home_steps": 100
+    },
+    {
+     "index": 1,
+     "part_index": 0,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 289,
+     "truth_done_at_stop": false,
+     "home_steps": 89
+    },
+    {
+     "index": 2,
+     "part_index": 0,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 297,
+     "truth_done_at_stop": false,
+     "home_steps": 97
+    },
+    {
+     "index": 3,
+     "part_index": 0,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "budget",
+       "steps": 14,
+       "judge_calls": 5,
+       "truth_at_stop": "in_progress",
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_budget",
+     "steps": 51,
+     "truth_done_at_stop": false,
+     "home_steps": 37
+    }
+   ],
+   "judge": {
+    "n": 574,
+    "agree": 574,
+    "premature_done": 0,
+    "false_failed": 0,
+    "errors": 0,
+    "mean_latency_s": 3.4843205574912894e-06,
+    "model_calls": 574,
+    "by_phase": {
+     "grasp": {
+      "n": 574,
+      "agree": 574,
+      "confusion": {
+       "in_progress->in_progress": 574
+      },
+      "model_calls": 574,
+      "called_confusion": {
+       "in_progress->in_progress": 574
+      },
+      "mean_latency_s": 3.4843205574912894e-06
+     },
+     "lift": {
+      "n": 0,
+      "agree": 0,
+      "confusion": {},
+      "model_calls": 0,
+      "called_confusion": {},
+      "mean_latency_s": 0.0
+     },
+     "place": {
+      "n": 0,
+      "agree": 0,
+      "confusion": {},
+      "model_calls": 0,
+      "called_confusion": {},
+      "mean_latency_s": 0.0
+     }
+    }
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 1 gear ring in the tray.",
+    "seed": 10012
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 1 gear ring in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "plan": {
+    "planner": "fixed",
+    "steps": [
+     {
+      "part_type": "gear_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     }
+    ],
+    "raw_text": "",
+    "error": null,
+    "fallback": false
+   },
+   "episode_dir": "runs/eval_v5div_40k_oracle/episodes/ep0012_seed10012"
+  },
+  {
+   "seed": 10013,
+   "success": false,
+   "reason": "spacer_ring: required 2, placed 1; dome_nut: required 2, placed 1",
+   "end_reason": "budget",
+   "steps_used": 1884,
+   "budget": 1800,
+   "attempts": [
+    {
+     "index": 0,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 39,
+       "judge_calls": 29,
+       "truth_at_stop": "done",
+       "target": "spacer_ring_1",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0114,
+       "target_step": 30,
+       "held_types": [
+        "spacer_ring"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "failed",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "failed"
+      }
+     ],
+     "outcome": "place_failed",
+     "steps": 97,
+     "truth_done_at_stop": false,
+     "home_steps": 36
+    },
+    {
+     "index": 1,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "dome_nut_1",
+       "target_type": "dome_nut",
+       "target_dist": 0.0581,
+       "target_step": 112,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 301,
+     "truth_done_at_stop": false,
+     "home_steps": 101
+    },
+    {
+     "index": 2,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 45,
+       "judge_calls": 35,
+       "truth_at_stop": "failed",
+       "target": "spacer_ring_1",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0337,
+       "target_step": 38,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 93,
+     "truth_done_at_stop": false,
+     "home_steps": 48
+    },
+    {
+     "index": 3,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 49,
+       "judge_calls": 39,
+       "truth_at_stop": "done",
+       "target": "spacer_ring_1",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0038,
+       "target_step": 45,
+       "held_types": [
+        "spacer_ring",
+        "dome_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "failed",
+       "steps": 27,
+       "judge_calls": 17,
+       "truth_at_stop": "failed"
+      }
+     ],
+     "outcome": "place_failed",
+     "steps": 126,
+     "truth_done_at_stop": false,
+     "home_steps": 39
+    },
+    {
+     "index": 4,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 39,
+       "judge_calls": 29,
+       "truth_at_stop": "failed",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0098,
+       "target_step": 33,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 88,
+     "truth_done_at_stop": false,
+     "home_steps": 49
+    },
+    {
+     "index": 5,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 42,
+       "judge_calls": 32,
+       "truth_at_stop": "failed",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0236,
+       "target_step": 36,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 93,
+     "truth_done_at_stop": false,
+     "home_steps": 51
+    },
+    {
+     "index": 6,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 111,
+       "judge_calls": 101,
+       "truth_at_stop": "failed",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0077,
+       "target_step": 44,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 171,
+     "truth_done_at_stop": false,
+     "home_steps": 60
+    },
+    {
+     "index": 7,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 88,
+       "judge_calls": 78,
+       "truth_at_stop": "failed",
+       "target": "dome_nut_1",
+       "target_type": "dome_nut",
+       "target_dist": 0.0165,
+       "target_step": 82,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 183,
+     "truth_done_at_stop": false,
+     "home_steps": 95
+    },
+    {
+     "index": 8,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 64,
+       "judge_calls": 54,
+       "truth_at_stop": "failed",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0014,
+       "target_step": 56,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 110,
+     "truth_done_at_stop": false,
+     "home_steps": 46
+    },
+    {
+     "index": 9,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "dome_nut_1",
+       "target_type": "dome_nut",
+       "target_dist": 0.0508,
+       "target_step": 181,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 293,
+     "truth_done_at_stop": false,
+     "home_steps": 93
+    },
+    {
+     "index": 10,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 43,
+       "judge_calls": 33,
+       "truth_at_stop": "failed",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0026,
+       "target_step": 30,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 85,
+     "truth_done_at_stop": false,
+     "home_steps": 42
+    },
+    {
+     "index": 11,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 47,
+       "judge_calls": 37,
+       "truth_at_stop": "failed",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0255,
+       "target_step": 37,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 87,
+     "truth_done_at_stop": false,
+     "home_steps": 40
+    },
+    {
+     "index": 12,
+     "part_index": 0,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "budget",
+       "steps": 73,
+       "judge_calls": 64,
+       "truth_at_stop": "in_progress",
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_budget",
+     "steps": 157,
+     "truth_done_at_stop": false,
+     "home_steps": 84
+    }
+   ],
+   "judge": {
+    "n": 930,
+    "agree": 930,
+    "premature_done": 0,
+    "false_failed": 0,
+    "errors": 0,
+    "mean_latency_s": 0.0019107526881720436,
+    "model_calls": 930,
+    "by_phase": {
+     "grasp": {
+      "n": 910,
+      "agree": 910,
+      "confusion": {
+       "in_progress->in_progress": 900,
+       "done->done": 2,
+       "failed->failed": 8
+      },
+      "model_calls": 910,
+      "called_confusion": {
+       "in_progress->in_progress": 900,
+       "done->done": 2,
+       "failed->failed": 8
+      },
+      "mean_latency_s": 0.001817582417582418
+     },
+     "lift": {
+      "n": 2,
+      "agree": 2,
+      "confusion": {
+       "done->done": 2
+      },
+      "model_calls": 2,
+      "called_confusion": {
+       "done->done": 2
+      },
+      "mean_latency_s": 0.0045000000000000005
+     },
+     "place": {
+      "n": 18,
+      "agree": 18,
+      "confusion": {
+       "failed->failed": 2,
+       "in_progress->in_progress": 16
+      },
+      "model_calls": 18,
+      "called_confusion": {
+       "failed->failed": 2,
+       "in_progress->in_progress": 16
+      },
+      "mean_latency_s": 0.006333333333333333
+     }
+    }
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "spacer_ring",
+      "quantity": 2
+     },
+     {
+      "part_type": "dome_nut",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 2 spacer rings and 2 dome nuts in the tray.",
+    "seed": 10013
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "spacer_ring",
+      "quantity": 2
+     },
+     {
+      "part_type": "dome_nut",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 2 spacer rings and 2 dome nuts in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "plan": {
+    "planner": "fixed",
+    "steps": [
+     {
+      "part_type": "spacer_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     }
+    ],
+    "raw_text": "",
+    "error": null,
+    "fallback": false
+   },
+   "episode_dir": "runs/eval_v5div_40k_oracle/episodes/ep0013_seed10013"
+  },
+  {
+   "seed": 10014,
+   "success": false,
+   "reason": "hex_nut: required 3, placed 2",
+   "end_reason": "budget",
+   "steps_used": 1540,
+   "budget": 1500,
+   "attempts": [
+    {
+     "index": 0,
+     "part_index": 0,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 177,
+       "judge_calls": 167,
+       "truth_at_stop": "done",
+       "target": "hex_nut_1",
+       "target_type": "hex_nut",
+       "target_dist": 0.023,
+       "target_step": 98,
+       "held_types": [
+        "hex_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 27,
+       "judge_calls": 17,
+       "truth_at_stop": "in_progress"
+      }
+     ],
+     "outcome": "done",
+     "steps": 268,
+     "truth_done_at_stop": false,
+     "home_steps": 53
+    },
+    {
+     "index": 1,
+     "part_index": 1,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 96,
+       "judge_calls": 86,
+       "truth_at_stop": "failed",
+       "target": "hex_nut_0",
+       "target_type": "hex_nut",
+       "target_dist": 0.0738,
+       "target_step": 86,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 134,
+     "truth_done_at_stop": false,
+     "home_steps": 38
+    },
+    {
+     "index": 2,
+     "part_index": 1,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 36,
+       "judge_calls": 26,
+       "truth_at_stop": "failed",
+       "target": "hex_nut_2",
+       "target_type": "hex_nut",
+       "target_dist": 0.0039,
+       "target_step": 28,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 75,
+     "truth_done_at_stop": false,
+     "home_steps": 39
+    },
+    {
+     "index": 3,
+     "part_index": 1,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "hex_nut_0",
+       "target_type": "hex_nut",
+       "target_dist": 0.0462,
+       "target_step": 51,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 279,
+     "truth_done_at_stop": false,
+     "home_steps": 79
+    },
+    {
+     "index": 4,
+     "part_index": 1,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 159,
+       "judge_calls": 149,
+       "truth_at_stop": "in_progress",
+       "target": "hex_nut_2",
+       "target_type": "hex_nut",
+       "target_dist": 0.0422,
+       "target_step": 121,
+       "held_types": [
+        "hex_nut"
+       ]
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 259,
+     "truth_done_at_stop": false,
+     "home_steps": 100
+    },
+    {
+     "index": 5,
+     "part_index": 1,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 39,
+       "judge_calls": 29,
+       "truth_at_stop": "failed",
+       "target": "hex_nut_2",
+       "target_type": "hex_nut",
+       "target_dist": 0.0111,
+       "target_step": 33,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 82,
+     "truth_done_at_stop": false,
+     "home_steps": 43
+    },
+    {
+     "index": 6,
+     "part_index": 1,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 57,
+       "judge_calls": 47,
+       "truth_at_stop": "failed",
+       "target": "hex_nut_2",
+       "target_type": "hex_nut",
+       "target_dist": 0.0067,
+       "target_step": 51,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 103,
+     "truth_done_at_stop": false,
+     "home_steps": 46
+    },
+    {
+     "index": 7,
+     "part_index": 1,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 88,
+       "judge_calls": 78,
+       "truth_at_stop": "done",
+       "target": "hex_nut_0",
+       "target_type": "hex_nut",
+       "target_dist": 0.0207,
+       "target_step": 42,
+       "held_types": [
+        "hex_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 38,
+       "judge_calls": 28,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 205,
+     "truth_done_at_stop": true,
+     "home_steps": 68
+    },
+    {
+     "index": 8,
+     "part_index": 2,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "budget",
+       "steps": 95,
+       "judge_calls": 86,
+       "truth_at_stop": "in_progress",
+       "target": "hex_nut_2",
+       "target_type": "hex_nut",
+       "target_dist": 0.017,
+       "target_step": 78,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_budget",
+     "steps": 135,
+     "truth_done_at_stop": false,
+     "home_steps": 40
+    }
+   ],
+   "judge": {
+    "n": 904,
+    "agree": 904,
+    "premature_done": 0,
+    "false_failed": 0,
+    "errors": 0,
+    "mean_latency_s": 0.00170353982300885,
+    "model_calls": 904,
+    "by_phase": {
+     "grasp": {
+      "n": 857,
+      "agree": 857,
+      "confusion": {
+       "in_progress->in_progress": 850,
+       "done->done": 2,
+       "failed->failed": 5
+      },
+      "model_calls": 857,
+      "called_confusion": {
+       "in_progress->in_progress": 850,
+       "done->done": 2,
+       "failed->failed": 5
+      },
+      "mean_latency_s": 0.0014935822637106187
+     },
+     "lift": {
+      "n": 2,
+      "agree": 2,
+      "confusion": {
+       "done->done": 2
+      },
+      "model_calls": 2,
+      "called_confusion": {
+       "done->done": 2
+      },
+      "mean_latency_s": 0.0045000000000000005
+     },
+     "place": {
+      "n": 45,
+      "agree": 45,
+      "confusion": {
+       "in_progress->in_progress": 43,
+       "done->done": 2
+      },
+      "model_calls": 45,
+      "called_confusion": {
+       "in_progress->in_progress": 43,
+       "done->done": 2
+      },
+      "mean_latency_s": 0.005577777777777779
+     }
+    }
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "hex_nut",
+      "quantity": 3
+     }
+    ],
+    "instruction_text": "Put 3 hex nuts in the tray.",
+    "seed": 10014
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "hex_nut",
+      "quantity": 3
+     }
+    ],
+    "instruction_text": "Put 3 hex nuts in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "plan": {
+    "planner": "fixed",
+    "steps": [
+     {
+      "part_type": "hex_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     }
+    ],
+    "raw_text": "",
+    "error": null,
+    "fallback": false
+   },
+   "episode_dir": "runs/eval_v5div_40k_oracle/episodes/ep0014_seed10014"
+  },
+  {
+   "seed": 10015,
+   "success": false,
+   "reason": "hex_nut: required 2, placed 1",
+   "end_reason": "budget",
+   "steps_used": 1539,
+   "budget": 1500,
+   "attempts": [
+    {
+     "index": 0,
+     "part_index": 0,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 161,
+       "judge_calls": 151,
+       "truth_at_stop": "failed",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.0654,
+       "target_step": 45,
+       "held_types": [
+        "hex_nut"
+       ]
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 249,
+     "truth_done_at_stop": false,
+     "home_steps": 88
+    },
+    {
+     "index": 1,
+     "part_index": 0,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "hex_nut_1",
+       "target_type": "hex_nut",
+       "target_dist": 0.0538,
+       "target_step": 82,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 300,
+     "truth_done_at_stop": false,
+     "home_steps": 100
+    },
+    {
+     "index": 2,
+     "part_index": 0,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 268,
+     "truth_done_at_stop": false,
+     "home_steps": 68
+    },
+    {
+     "index": 3,
+     "part_index": 0,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "flange_nut_0",
+       "target_type": "flange_nut",
+       "target_dist": 0.1356,
+       "target_step": 125,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 300,
+     "truth_done_at_stop": false,
+     "home_steps": 100
+    },
+    {
+     "index": 4,
+     "part_index": 0,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 63,
+       "judge_calls": 53,
+       "truth_at_stop": "done",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.0097,
+       "target_step": 59,
+       "held_types": [
+        "gear_ring"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 29,
+       "judge_calls": 19,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 153,
+     "truth_done_at_stop": true,
+     "home_steps": 50
+    },
+    {
+     "index": 5,
+     "part_index": 1,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 34,
+       "judge_calls": 24,
+       "truth_at_stop": "done",
+       "target": "hex_nut_0",
+       "target_type": "hex_nut",
+       "target_dist": 0.014,
+       "target_step": 29,
+       "held_types": [
+        "hex_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 35,
+       "judge_calls": 25,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 125,
+     "truth_done_at_stop": true,
+     "home_steps": 45
+    },
+    {
+     "index": 6,
+     "part_index": 2,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 92,
+       "judge_calls": 82,
+       "truth_at_stop": "failed",
+       "target": "flange_nut_0",
+       "target_type": "flange_nut",
+       "target_dist": 0.0048,
+       "target_step": 86,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 144,
+     "truth_done_at_stop": false,
+     "home_steps": 52
+    }
+   ],
+   "judge": {
+    "n": 926,
+    "agree": 926,
+    "premature_done": 0,
+    "false_failed": 0,
+    "errors": 0,
+    "mean_latency_s": 0.000504319654427646,
+    "model_calls": 926,
+    "by_phase": {
+     "grasp": {
+      "n": 880,
+      "agree": 880,
+      "confusion": {
+       "in_progress->in_progress": 876,
+       "failed->failed": 2,
+       "done->done": 2
+      },
+      "model_calls": 880,
+      "called_confusion": {
+       "in_progress->in_progress": 876,
+       "failed->failed": 2,
+       "done->done": 2
+      },
+      "mean_latency_s": 0.0003159090909090909
+     },
+     "lift": {
+      "n": 2,
+      "agree": 2,
+      "confusion": {
+       "done->done": 2
+      },
+      "model_calls": 2,
+      "called_confusion": {
+       "done->done": 2
+      },
+      "mean_latency_s": 0.003
+     },
+     "place": {
+      "n": 44,
+      "agree": 44,
+      "confusion": {
+       "in_progress->in_progress": 42,
+       "done->done": 2
+      },
+      "model_calls": 44,
+      "called_confusion": {
+       "in_progress->in_progress": 42,
+       "done->done": 2
+      },
+      "mean_latency_s": 0.00415909090909091
+     }
+    }
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     },
+     {
+      "part_type": "hex_nut",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 1 gear ring and 2 hex nuts in the tray.",
+    "seed": 10015
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     },
+     {
+      "part_type": "hex_nut",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 1 gear ring and 2 hex nuts in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "plan": {
+    "planner": "fixed",
+    "steps": [
+     {
+      "part_type": "gear_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     }
+    ],
+    "raw_text": "",
+    "error": null,
+    "fallback": false
+   },
+   "episode_dir": "runs/eval_v5div_40k_oracle/episodes/ep0015_seed10015"
+  },
+  {
+   "seed": 10016,
+   "success": true,
+   "reason": "ok",
+   "end_reason": "judged_all_done",
+   "steps_used": 1058,
+   "budget": 1200,
+   "attempts": [
+    {
+     "index": 0,
+     "part_index": 0,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "flange_nut_0",
+       "target_type": "flange_nut",
+       "target_dist": 0.0402,
+       "target_step": 91,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 300,
+     "truth_done_at_stop": false,
+     "home_steps": 100
+    },
+    {
+     "index": 1,
+     "part_index": 0,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 43,
+       "judge_calls": 33,
+       "truth_at_stop": "failed",
+       "target": "flange_nut_1",
+       "target_type": "flange_nut",
+       "target_dist": 0.0371,
+       "target_step": 37,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 94,
+     "truth_done_at_stop": false,
+     "home_steps": 51
+    },
+    {
+     "index": 2,
+     "part_index": 0,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 113,
+       "judge_calls": 103,
+       "truth_at_stop": "failed",
+       "target": "flange_nut_0",
+       "target_type": "flange_nut",
+       "target_dist": 0.0779,
+       "target_step": 105,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 209,
+     "truth_done_at_stop": false,
+     "home_steps": 96
+    },
+    {
+     "index": 3,
+     "part_index": 0,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 65,
+       "judge_calls": 55,
+       "truth_at_stop": "done",
+       "target": "flange_nut_1",
+       "target_type": "flange_nut",
+       "target_dist": 0.0119,
+       "target_step": 55,
+       "held_types": [
+        "flange_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 28,
+       "judge_calls": 18,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 141,
+     "truth_done_at_stop": true,
+     "home_steps": 37
+    },
+    {
+     "index": 4,
+     "part_index": 1,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 34,
+       "judge_calls": 24,
+       "truth_at_stop": "failed",
+       "target": "flange_nut_0",
+       "target_type": "flange_nut",
+       "target_dist": 0.002,
+       "target_step": 28,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 73,
+     "truth_done_at_stop": false,
+     "home_steps": 39
+    },
+    {
+     "index": 5,
+     "part_index": 1,
+     "part_type": "flange_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 117,
+       "judge_calls": 107,
+       "truth_at_stop": "done",
+       "target": "flange_nut_0",
+       "target_type": "flange_nut",
+       "target_dist": 0.0187,
+       "target_step": 101,
+       "held_types": [
+        "flange_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 38,
+       "judge_calls": 28,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 241,
+     "truth_done_at_stop": true,
+     "home_steps": 75
+    }
+   ],
+   "judge": {
+    "n": 560,
+    "agree": 560,
+    "premature_done": 0,
+    "false_failed": 0,
+    "errors": 0,
+    "mean_latency_s": 0.0007500000000000001,
+    "model_calls": 560,
+    "by_phase": {
+     "grasp": {
+      "n": 512,
+      "agree": 512,
+      "confusion": {
+       "in_progress->in_progress": 507,
+       "failed->failed": 3,
+       "done->done": 2
+      },
+      "model_calls": 512,
+      "called_confusion": {
+       "in_progress->in_progress": 507,
+       "failed->failed": 3,
+       "done->done": 2
+      },
+      "mean_latency_s": 0.0004746093750000001
+     },
+     "lift": {
+      "n": 2,
+      "agree": 2,
+      "confusion": {
+       "done->done": 2
+      },
+      "model_calls": 2,
+      "called_confusion": {
+       "done->done": 2
+      },
+      "mean_latency_s": 0.0025
+     },
+     "place": {
+      "n": 46,
+      "agree": 46,
+      "confusion": {
+       "in_progress->in_progress": 44,
+       "done->done": 2
+      },
+      "model_calls": 46,
+      "called_confusion": {
+       "in_progress->in_progress": 44,
+       "done->done": 2
+      },
+      "mean_latency_s": 0.0037391304347826095
+     }
+    }
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "flange_nut",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 2 flange nuts in the tray.",
+    "seed": 10016
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "flange_nut",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 2 flange nuts in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "plan": {
+    "planner": "fixed",
+    "steps": [
+     {
+      "part_type": "flange_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "flange_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     }
+    ],
+    "raw_text": "",
+    "error": null,
+    "fallback": false
+   },
+   "episode_dir": "runs/eval_v5div_40k_oracle/episodes/ep0016_seed10016"
+  },
+  {
+   "seed": 10017,
+   "success": false,
+   "reason": "gear_ring: required 1, placed 0",
+   "end_reason": "budget",
+   "steps_used": 1568,
+   "budget": 1500,
+   "attempts": [
+    {
+     "index": 0,
+     "part_index": 0,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 133,
+       "judge_calls": 123,
+       "truth_at_stop": "failed",
+       "target": "hex_nut_1",
+       "target_type": "hex_nut",
+       "target_dist": 0.0556,
+       "target_step": 127,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 226,
+     "truth_done_at_stop": false,
+     "home_steps": 93
+    },
+    {
+     "index": 1,
+     "part_index": 0,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "hex_nut_1",
+       "target_type": "hex_nut",
+       "target_dist": 0.0537,
+       "target_step": 91,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 294,
+     "truth_done_at_stop": false,
+     "home_steps": 94
+    },
+    {
+     "index": 2,
+     "part_index": 0,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 56,
+       "judge_calls": 46,
+       "truth_at_stop": "done",
+       "target": "hex_nut_1",
+       "target_type": "hex_nut",
+       "target_dist": 0.0165,
+       "target_step": 29,
+       "held_types": [
+        "hex_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 28,
+       "judge_calls": 18,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 132,
+     "truth_done_at_stop": true,
+     "home_steps": 37
+    },
+    {
+     "index": 3,
+     "part_index": 1,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.1001,
+       "target_step": 161,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 300,
+     "truth_done_at_stop": false,
+     "home_steps": 100
+    },
+    {
+     "index": 4,
+     "part_index": 1,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.1242,
+       "target_step": 82,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 294,
+     "truth_done_at_stop": false,
+     "home_steps": 94
+    },
+    {
+     "index": 5,
+     "part_index": 1,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 127,
+       "judge_calls": 117,
+       "truth_at_stop": "done",
+       "target": "hex_nut_0",
+       "target_type": "hex_nut",
+       "target_dist": 0.006,
+       "target_step": 123,
+       "held_types": [
+        "hex_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 29,
+       "judge_calls": 19,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 212,
+     "truth_done_at_stop": true,
+     "home_steps": 45
+    },
+    {
+     "index": 6,
+     "part_index": 2,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "budget",
+       "steps": 42,
+       "judge_calls": 33,
+       "truth_at_stop": "in_progress",
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_budget",
+     "steps": 110,
+     "truth_done_at_stop": false,
+     "home_steps": 68
+    }
+   ],
+   "judge": {
+    "n": 927,
+    "agree": 927,
+    "premature_done": 0,
+    "false_failed": 0,
+    "errors": 0,
+    "mean_latency_s": 0.000870550161812298,
+    "model_calls": 927,
+    "by_phase": {
+     "grasp": {
+      "n": 888,
+      "agree": 888,
+      "confusion": {
+       "in_progress->in_progress": 885,
+       "failed->failed": 1,
+       "done->done": 2
+      },
+      "model_calls": 888,
+      "called_confusion": {
+       "in_progress->in_progress": 885,
+       "failed->failed": 1,
+       "done->done": 2
+      },
+      "mean_latency_s": 0.0007342342342342344
+     },
+     "lift": {
+      "n": 2,
+      "agree": 2,
+      "confusion": {
+       "done->done": 2
+      },
+      "model_calls": 2,
+      "called_confusion": {
+       "done->done": 2
+      },
+      "mean_latency_s": 0.0025
+     },
+     "place": {
+      "n": 37,
+      "agree": 37,
+      "confusion": {
+       "in_progress->in_progress": 35,
+       "done->done": 2
+      },
+      "model_calls": 37,
+      "called_confusion": {
+       "in_progress->in_progress": 35,
+       "done->done": 2
+      },
+      "mean_latency_s": 0.004054054054054054
+     }
+    }
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "hex_nut",
+      "quantity": 2
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 hex nuts and 1 gear ring in the tray.",
+    "seed": 10017
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "hex_nut",
+      "quantity": 2
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 hex nuts and 1 gear ring in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "plan": {
+    "planner": "fixed",
+    "steps": [
+     {
+      "part_type": "hex_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     }
+    ],
+    "raw_text": "",
+    "error": null,
+    "fallback": false
+   },
+   "episode_dir": "runs/eval_v5div_40k_oracle/episodes/ep0017_seed10017"
+  },
+  {
+   "seed": 10018,
+   "success": false,
+   "reason": "gear_ring: required 1, placed 0",
+   "end_reason": "budget",
+   "steps_used": 1572,
+   "budget": 1500,
+   "attempts": [
+    {
+     "index": 0,
+     "part_index": 0,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 121,
+       "judge_calls": 111,
+       "truth_at_stop": "done",
+       "target": "hex_nut_1",
+       "target_type": "hex_nut",
+       "target_dist": 0.006,
+       "target_step": 114,
+       "held_types": [
+        "hex_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 29,
+       "judge_calls": 19,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 219,
+     "truth_done_at_stop": true,
+     "home_steps": 58
+    },
+    {
+     "index": 1,
+     "part_index": 1,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 178,
+       "judge_calls": 168,
+       "truth_at_stop": "failed",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.0311,
+       "target_step": 31,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 274,
+     "truth_done_at_stop": false,
+     "home_steps": 96
+    },
+    {
+     "index": 2,
+     "part_index": 1,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 137,
+       "judge_calls": 127,
+       "truth_at_stop": "failed",
+       "target": "hex_nut_0",
+       "target_type": "hex_nut",
+       "target_dist": 0.0478,
+       "target_step": 82,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 231,
+     "truth_done_at_stop": false,
+     "home_steps": 94
+    },
+    {
+     "index": 3,
+     "part_index": 1,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.0532,
+       "target_step": 113,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 300,
+     "truth_done_at_stop": false,
+     "home_steps": 100
+    },
+    {
+     "index": 4,
+     "part_index": 1,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 53,
+       "judge_calls": 43,
+       "truth_at_stop": "failed",
+       "target": "hex_nut_0",
+       "target_type": "hex_nut",
+       "target_dist": 0.0169,
+       "target_step": 47,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 92,
+     "truth_done_at_stop": false,
+     "home_steps": 39
+    },
+    {
+     "index": 5,
+     "part_index": 1,
+     "part_type": "hex_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 67,
+       "judge_calls": 57,
+       "truth_at_stop": "done",
+       "target": "hex_nut_0",
+       "target_type": "hex_nut",
+       "target_dist": 0.0117,
+       "target_step": 60,
+       "held_types": [
+        "hex_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 33,
+       "judge_calls": 23,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 151,
+     "truth_done_at_stop": true,
+     "home_steps": 40
+    },
+    {
+     "index": 6,
+     "part_index": 2,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 74,
+       "judge_calls": 64,
+       "truth_at_stop": "failed",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.0298,
+       "target_step": 41,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 145,
+     "truth_done_at_stop": false,
+     "home_steps": 71
+    },
+    {
+     "index": 7,
+     "part_index": 2,
+     "part_type": "gear_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "budget",
+       "steps": 88,
+       "judge_calls": 79,
+       "truth_at_stop": "in_progress",
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_budget",
+     "steps": 160,
+     "truth_done_at_stop": false,
+     "home_steps": 72
+    }
+   ],
+   "judge": {
+    "n": 882,
+    "agree": 882,
+    "premature_done": 0,
+    "false_failed": 0,
+    "errors": 0,
+    "mean_latency_s": 0.0014977324263038554,
+    "model_calls": 882,
+    "by_phase": {
+     "grasp": {
+      "n": 838,
+      "agree": 838,
+      "confusion": {
+       "in_progress->in_progress": 832,
+       "done->done": 2,
+       "failed->failed": 4
+      },
+      "model_calls": 838,
+      "called_confusion": {
+       "in_progress->in_progress": 832,
+       "done->done": 2,
+       "failed->failed": 4
+      },
+      "mean_latency_s": 0.0013389021479713607
+     },
+     "lift": {
+      "n": 2,
+      "agree": 2,
+      "confusion": {
+       "done->done": 2
+      },
+      "model_calls": 2,
+      "called_confusion": {
+       "done->done": 2
+      },
+      "mean_latency_s": 0.004
+     },
+     "place": {
+      "n": 42,
+      "agree": 42,
+      "confusion": {
+       "in_progress->in_progress": 40,
+       "done->done": 2
+      },
+      "model_calls": 42,
+      "called_confusion": {
+       "in_progress->in_progress": 40,
+       "done->done": 2
+      },
+      "mean_latency_s": 0.004547619047619049
+     }
+    }
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "hex_nut",
+      "quantity": 2
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 hex nuts and 1 gear ring in the tray.",
+    "seed": 10018
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "hex_nut",
+      "quantity": 2
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 1
+     }
+    ],
+    "instruction_text": "Put 2 hex nuts and 1 gear ring in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "plan": {
+    "planner": "fixed",
+    "steps": [
+     {
+      "part_type": "hex_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "hex_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     }
+    ],
+    "raw_text": "",
+    "error": null,
+    "fallback": false
+   },
+   "episode_dir": "runs/eval_v5div_40k_oracle/episodes/ep0018_seed10018"
+  },
+  {
+   "seed": 10019,
+   "success": false,
+   "reason": "spacer_ring: required 3, placed 2; gear_ring: required 2, placed 0",
+   "end_reason": "budget",
+   "steps_used": 2440,
+   "budget": 2400,
+   "attempts": [
+    {
+     "index": 0,
+     "part_index": 0,
+     "part_type": "dome_nut",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 41,
+       "judge_calls": 31,
+       "truth_at_stop": "done",
+       "target": "dome_nut_0",
+       "target_type": "dome_nut",
+       "target_dist": 0.0124,
+       "target_step": 34,
+       "held_types": [
+        "dome_nut"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 33,
+       "judge_calls": 23,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 127,
+     "truth_done_at_stop": true,
+     "home_steps": 42
+    },
+    {
+     "index": 1,
+     "part_index": 1,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 112,
+       "judge_calls": 102,
+       "truth_at_stop": "done",
+       "target": "spacer_ring_2",
+       "target_type": "spacer_ring",
+       "target_dist": 0.0078,
+       "target_step": 107,
+       "held_types": [
+        "spacer_ring"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 30,
+       "judge_calls": 20,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 221,
+     "truth_done_at_stop": true,
+     "home_steps": 68
+    },
+    {
+     "index": 2,
+     "part_index": 2,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 197,
+       "judge_calls": 187,
+       "truth_at_stop": "failed",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.0267,
+       "target_step": 100,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 249,
+     "truth_done_at_stop": false,
+     "home_steps": 52
+    },
+    {
+     "index": 3,
+     "part_index": 2,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "failed",
+       "steps": 167,
+       "judge_calls": 157,
+       "truth_at_stop": "in_progress",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.0291,
+       "target_step": 141,
+       "held_types": [
+        "gear_ring"
+       ]
+      }
+     ],
+     "outcome": "grasp_failed",
+     "steps": 266,
+     "truth_done_at_stop": false,
+     "home_steps": 99
+    },
+    {
+     "index": 4,
+     "part_index": 2,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "done",
+       "steps": 34,
+       "judge_calls": 24,
+       "truth_at_stop": "done",
+       "target": "spacer_ring_1",
+       "target_type": "spacer_ring",
+       "target_dist": 0.011,
+       "target_step": 30,
+       "held_types": [
+        "spacer_ring"
+       ]
+      },
+      {
+       "phase": "lift",
+       "outcome": "done",
+       "steps": 11,
+       "judge_calls": 1,
+       "truth_at_stop": "done"
+      },
+      {
+       "phase": "place",
+       "outcome": "done",
+       "steps": 31,
+       "judge_calls": 21,
+       "truth_at_stop": "done"
+      }
+     ],
+     "outcome": "done",
+     "steps": 114,
+     "truth_done_at_stop": true,
+     "home_steps": 38
+    },
+    {
+     "index": 5,
+     "part_index": 3,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.1101,
+       "target_step": 65,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 299,
+     "truth_done_at_stop": false,
+     "home_steps": 99
+    },
+    {
+     "index": 6,
+     "part_index": 3,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 294,
+     "truth_done_at_stop": false,
+     "home_steps": 94
+    },
+    {
+     "index": 7,
+     "part_index": 3,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.1376,
+       "target_step": 132,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 282,
+     "truth_done_at_stop": false,
+     "home_steps": 82
+    },
+    {
+     "index": 8,
+     "part_index": 3,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "gear_ring_0",
+       "target_type": "gear_ring",
+       "target_dist": 0.1003,
+       "target_step": 63,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 294,
+     "truth_done_at_stop": false,
+     "home_steps": 94
+    },
+    {
+     "index": 9,
+     "part_index": 3,
+     "part_type": "spacer_ring",
+     "phases": [
+      {
+       "phase": "grasp",
+       "outcome": "timeout",
+       "steps": 200,
+       "judge_calls": 191,
+       "truth_at_stop": "in_progress",
+       "target": "spacer_ring_0",
+       "target_type": "spacer_ring",
+       "target_dist": 0.1779,
+       "target_step": 189,
+       "held_types": []
+      }
+     ],
+     "outcome": "grasp_timeout",
+     "steps": 294,
+     "truth_done_at_stop": false,
+     "home_steps": 94
+    }
+   ],
+   "judge": {
+    "n": 1518,
+    "agree": 1518,
+    "premature_done": 0,
+    "false_failed": 0,
+    "errors": 0,
+    "mean_latency_s": 0.00355270092226614,
+    "model_calls": 1518,
+    "by_phase": {
+     "grasp": {
+      "n": 1451,
+      "agree": 1451,
+      "confusion": {
+       "in_progress->in_progress": 1446,
+       "done->done": 3,
+       "failed->failed": 2
+      },
+      "model_calls": 1451,
+      "called_confusion": {
+       "in_progress->in_progress": 1446,
+       "done->done": 3,
+       "failed->failed": 2
+      },
+      "mean_latency_s": 0.003325982081323225
+     },
+     "lift": {
+      "n": 3,
+      "agree": 3,
+      "confusion": {
+       "done->done": 3
+      },
+      "model_calls": 3,
+      "called_confusion": {
+       "done->done": 3
+      },
+      "mean_latency_s": 0.007
+     },
+     "place": {
+      "n": 64,
+      "agree": 64,
+      "confusion": {
+       "in_progress->in_progress": 61,
+       "done->done": 3
+      },
+      "model_calls": 64,
+      "called_confusion": {
+       "in_progress->in_progress": 61,
+       "done->done": 3
+      },
+      "mean_latency_s": 0.00853125
+     }
+    }
+   },
+   "command": {
+    "items": [
+     {
+      "part_type": "dome_nut",
+      "quantity": 1
+     },
+     {
+      "part_type": "spacer_ring",
+      "quantity": 3
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 1 dome nut, 3 spacer rings and 2 gear rings in the tray.",
+    "seed": 10019
+   },
+   "planned_command": {
+    "items": [
+     {
+      "part_type": "dome_nut",
+      "quantity": 1
+     },
+     {
+      "part_type": "spacer_ring",
+      "quantity": 3
+     },
+     {
+      "part_type": "gear_ring",
+      "quantity": 2
+     }
+    ],
+    "instruction_text": "Put 1 dome nut, 3 spacer rings and 2 gear rings in the tray.",
+    "seed": null
+   },
+   "monitor_read": {
+    "exact": true,
+    "type_set_match": true,
+    "pair_precision": 1.0,
+    "pair_recall": 1.0
+   },
+   "parse_error": null,
+   "plan": {
+    "planner": "fixed",
+    "steps": [
+     {
+      "part_type": "dome_nut",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "dome_nut",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "spacer_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "grasp",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "lift",
+      "success_check": "",
+      "failure_check": ""
+     },
+     {
+      "part_type": "gear_ring",
+      "phase": "place",
+      "success_check": "",
+      "failure_check": ""
+     }
+    ],
+    "raw_text": "",
+    "error": null,
+    "fallback": false
+   },
+   "episode_dir": "runs/eval_v5div_40k_oracle/episodes/ep0019_seed10019"
+  }
+ ],
+ "phased": true,
+ "planner": "fixed",
+ "plan_fallbacks": 0,
+ "verdicts_by_phase": {
+  "grasp": {
+   "in_progress->in_progress": 17063,
+   "failed->failed": 61,
+   "done->done": 43
+  },
+  "lift": {
+   "failed->failed": 1,
+   "done->done": 42
+  },
+  "place": {
+   "in_progress->in_progress": 896,
+   "done->done": 37,
+   "failed->failed": 2
+  }
+ },
+ "phase_outcomes": {
+  "grasp": {
+   "failed|truth=failed": 56,
+   "timeout|truth=in_progress": 47,
+   "failed|truth=in_progress": 5,
+   "done|truth=done": 42,
+   "budget|truth=in_progress": 7,
+   "done|truth=in_progress": 1
+  },
+  "lift": {
+   "failed|truth=failed": 1,
+   "done|truth=done": 42
+  },
+  "place": {
+   "done|truth=done": 33,
+   "budget|truth=in_progress": 3,
+   "done|truth=in_progress": 4,
+   "failed|truth=failed": 2
+  }
+ },
+ "home_steps_mean": 65.95569620253164
+}

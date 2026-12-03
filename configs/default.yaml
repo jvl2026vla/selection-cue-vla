@@ -1,0 +1,236 @@
+# Task A environment configuration (spec §6, §5, §3, §9)
+
+sim:
+  robot: MountedPanda          # LIBERO's Panda-on-mount, copied into taska/robots
+  controller: OSC_POSE         # robosuite default_panda OSC gains (kp 150)
+  control_freq: 10             # policy Hz (SmolVLA / LeRobot LIBERO convention)
+  horizon_subtask: 300         # max policy steps per single-part attempt (then the VLA is reset and re-instructed)
+  horizon_command_extra: 2     # command budget = horizon_subtask * (total parts in the command + this)
+  # phased sub-tasks (grasp -> lift -> place, each a separate VLA command judged on its own):
+  # max policy steps per phase before it counts as failed (the arm goes home, the part starts over)
+  horizon_phase: {grasp: 200, lift: 100, place: 300}
+  settle_steps: 10             # zero-action steps after reset so parts come to rest
+  # arm return between sub-tasks / after a failure: joint (lift, then a minimum-jerk joint-space move to
+  # the home angles, as a real arm's "move to home") | teleport (write the home joint angles; old runs)
+  home_mode: joint
+  home_joint: {lift_max_steps: 30, peak_joint_vel: 1.0, min_time_s: 1.0, hold_s: 0.3}
+  render_gpu_device_id: -1     # -1 -> infer from CUDA_VISIBLE_DEVICES / GPUS
+
+scene:
+  # Robot base sits at x = -0.16 - table_x/2 (MountedPanda offset) -> -0.56 for table_x = 0.8.
+  # Containers must stay within ~0.72 m of the base (Panda reach at table height).
+  table_full_size: [0.8, 1.0, 0.05]
+  table_offset: [0.0, 0.0, 0.8]      # table top z in world (robosuite TableArena default)
+  # containers: (x, y) of the floor-top centre relative to the table-top centre
+  box:
+    xy: [-0.05, -0.20]
+    inner_size: [0.34, 0.28]
+    wall_height: 0.03           # Panda hand bottom is ~3.5 cm above the grasp height; keep walls below it
+    wall_thickness: 0.01
+    placement_margin: 0.03      # min distance from part bbox to inner walls at spawn
+    # parts layout: random (the command's parts + distractors, uniform xy and yaw) | type_columns | mixed_grid.
+    # The last two are layout tests: layout_per_type parts of every type in every episode, yaw 0, the same scene every
+    # episode, only the command changes (placement_margin is not used).
+    #   type_columns: one column per type running away from the robot, even gaps (5 per type reach 1 cm from the walls,
+    #                 outside the demo placement range)
+    #   mixed_grid:   layout_grid.lines lines (default layout_per_type) running away from the robot, layout_grid.cells
+    #                 cells each (default one per type), the type order shifted by layout_grid.shift per line (no type
+    #                 repeats along a line, across lines or diagonally); cell centres span layout_grid.x / .y around
+    #                 the box centre (default = inside the demo range).  Parts per type follow from the grid; commands
+    #                 never ask for more of a type than the box holds.
+    layout: random
+    layout_per_type: 5
+    layout_grid: {x: [-0.112, 0.112], y: [-0.082, 0.082], shift: 2, lines: null, cells: null}
+    rgba: [0.35, 0.25, 0.15, 1.0]
+  tray:
+    xy: [-0.05, 0.20]
+    inner_size: [0.34, 0.28]
+    wall_height: 0.018
+    wall_thickness: 0.008
+    rgba: [0.25, 0.35, 0.55, 1.0]
+  # instruction monitor (지령 모니터): behind the parts box at the far table edge, screen facing the robot.
+  # The screen texture is re-rendered from the sampled Command on every reset (hard_reset reloads it).
+  monitor:
+    enabled: true
+    xy: [0.39, -0.20]           # screen-plane centre relative to the table-top centre (+x = far side)
+    screen_center_height: 0.14  # above the table top. Bezel top stays below the default agentview frame.
+    screen_size: [0.32, 0.20]   # [w, h] metres, 16:10 (same ratio as board_size)
+    bezel: 0.012
+    panel_depth: 0.02
+    stand_height: 0.028         # pillar below the bezel; the foot rests on the table
+    body_rgba: [0.12, 0.12, 0.13, 1.0]
+    emission: 0.8               # self-lit screen material
+    board_size: [1024, 640]     # rendered instruction image (pixels)
+    flip_v: false               # set true if render_monitor() shows the board upside-down
+    worker_ko: "팀명_로봇명"
+    worker_en: "TEAM_ROBOT_NAME"
+    font_dir: null              # null -> taska/assets/fonts (run scripts/fetch_fonts.py once)
+
+parts:
+  scale: 1.0                  # multiplies catalog dims (catalog is already ~2.5x real size)
+  density: null               # null -> per-part catalog density
+  friction: [1.0, 0.005, 0.0001]
+  visual_mesh: true           # procedural mesh appearance (false -> bare collision primitives)
+
+camera:
+  agentview: agentview        # robosuite TableArena camera (same pose as LIBERO agentview)
+  wrist: robot0_eye_in_hand
+  height: 256
+  width: 256
+  # libero_front: arena camera untouched (bit-identical to the original LIBERO view).
+  # over_shoulder: behind the robot looking along the arm's reach; the monitor is in view (A/B only).
+  agentview_preset: libero_front
+  presets:
+    over_shoulder: {pos: [-1.00, -0.55, 1.50], target: [0.15, -0.10, 0.85], fovy: 55}
+  # dedicated high-res camera looking straight at the monitor (VLM input, rendered on demand only)
+  monitorview:
+    name: monitorview
+    width: 800
+    height: 500
+    distance: 0.22            # metres in front of the screen (-x side)
+    fovy: 60                  # 2*0.22*tan(30deg) = 0.254 m vertical coverage -> 0.20 m screen ~ 79 %
+  # dedicated camera on box + tray + gripper from the far right (VLM progress-judge input, on demand only).
+  # Offsets are relative to the tray floor-top centre.
+  trayview:
+    name: trayview
+    width: 2560               # 2K (QHD). Was 960x720 until 2026-09-28; same pose and vertical fovy.
+    height: 1440
+    pos_offset: [0.42, 0.22, 0.48]
+    target_offset: [-0.02, -0.10, 0.0]
+    fovy: 55
+  # side view of the box at table height (VLM phase judge: is the part lifted above the rim?).
+  # Offsets are relative to the box floor-top centre (-y = the robot's left, away from the tray).
+  boxview:
+    name: boxview
+    width: 2560
+    height: 1440
+    pos_offset: [0.0, -0.50, 0.11]
+    target_offset: [0.0, 0.0, 0.085]
+    fovy: 45
+  # fixed camera straight above the tray (VLM phase judge: how many parts lie in the tray?).  The tray's long
+  # side (x) runs along the image width; a 2.5 cm part is ~100 px wide.  Offsets relative to the tray floor top.
+  traytop:
+    name: traytop
+    width: 2560
+    height: 1440
+    pos_offset: [0.0, 0.0, 0.40]
+    target_offset: [0.0, 0.0, 0.0]
+    up: [0.0, 1.0, 0.0]
+    fovy: 45
+  # the wrist camera rendered on demand at judge resolution (the policy keeps its 256x256 image)
+  wrist_judge: {width: 2560, height: 1440}
+
+command:
+  part_types: [flange_nut, gear_ring, spacer_ring, hex_nut, dome_nut]
+  n_types_range: [1, 3]
+  quantity_range: [1, 3]
+  max_total: 6
+  min_total: 1                # commands with fewer parts are resampled
+  distractors_range: [0, 2]   # extra parts (other types) placed in the box
+  strict_counts: true         # over-placement / wrong-type in tray counts as failure (§10.2)
+
+randomization:
+  part_placement: true        # uniform xy in box, overlap-free (§6.3)
+  part_yaw: true              # z rotation in [0, 2pi)
+  textures: false
+  camera_jitter: false
+  # ---- training-data variety (scripts/collect_demos.py --override ...); everything below is off by default, so
+  # evaluation scenes are the original ones.
+  # per-episode lighting and surface reflection: main light direction / strength / shadow, an extra spot light
+  # (position, strength, shadow), one colour temperature for both, ambient fill, metal and table-top specular
+  # highlight, table-top reflectance (TaskAEnv._randomize_lighting)
+  lighting: false
+  lighting_ranges:
+    main_elevation_deg: [40, 85]
+    main_diffuse: [0.3, 0.85]              # default scene: 0.7 (+ headlight 0.4, ambient 0.1, no spot)
+    main_shadow_prob: 0.5
+    shadowclip: 0.12                       # directional shadow map half size / model extent
+    specular: [0.1, 0.5]
+    spot_offset_low: [-0.6, -0.7, 0.6]     # spot light position relative to the table-top centre [m]
+    spot_offset_high: [0.6, 0.7, 1.2]
+    spot_diffuse: [0.0, 0.35]
+    spot_shadow_prob: 0.3
+    ambient: [0.03, 0.2]
+    head_diffuse: [0.15, 0.45]
+    head_specular: [0.1, 0.5]
+    metal_specular: [0.3, 1.0]
+    metal_shininess: [0.2, 0.9]
+    table_specular: [0.0, 0.5]
+    table_shininess: [0.0, 0.6]
+    table_reflectance: [0.0, 0.15]
+  # random start pose near home, also on every return home (TaskAEnv._home_qpos)
+  robot_init_jitter: false
+  robot_jitter: {joint_rad: [0.08, 0.08, 0.08, 0.08, 0.03, 0.03, 0.3], eef_m: [0.0, 0.05], max_tilt_deg: 3.0}
+  # scene kind per episode, {kind: weight}; null = sparse only.  sparse: the original scenes (command parts +
+  # command.distractors_range parts of other types).  dense: + extra_parts parts of any type scattered with a
+  # random gap.  grid: lines x cells grid, fill of the cells occupied, each part jittered inside its cell.
+  # dense / grid: random yaw, placement margin drawn from margin, a look-alike part next to each command part
+  # with similar_prob (lookalikes).
+  scene_mix: null
+  dense: {extra_parts: [6, 14], gap: [0.004, 0.02], margin: [0.015, 0.03], similar_prob: 0.5}
+  grid: {lines: [3, 4], cells: [4, 5], fill: [0.7, 1.0], margin: [0.015, 0.03], similar_prob: 0.5}
+  lookalikes:
+    hex_nut: [dome_nut, flange_nut]
+    dome_nut: [hex_nut]
+    flange_nut: [hex_nut, gear_ring]
+    gear_ring: [spacer_ring, flange_nut]
+    spacer_ring: [gear_ring]
+
+# Target highlighting (taska/perception/highlight.py): the sub-task's target parts in the box are painted
+# in a colour on both policy images and the VLA is told "pick the part highlighted in <colour> ...".
+highlight:
+  enabled: false
+  segmenter: oracle           # oracle (simulator segmentation) | yolo
+  alpha: 0.55
+  colors: {red: [230, 40, 40], green: [40, 200, 60], yellow: [240, 220, 40]}   # one drawn per sub-task
+  # all: every part of the sub-task's type in the box (v3hl-v5div data) | one: a single part, the one the oracle
+  # picks (most room to its neighbours); yolo chooses it from the front image by the same rule and both cameras
+  # paint the detection whose camera ray passes within track_radius of the tracked target point
+  target: all
+  track_radius: 0.03
+  background: color           # color | gray (everything except the painted part in greyscale)
+  yolo: {weights: outputs/yolo_parts/train/weights/best.pt, imgsz: 512, conf: 0.4, device: null}
+
+# VLM monitor reader (taska/orchestrator): reads the monitorview image into a Command.
+vlm:
+  model_id: Qwen/Qwen2.5-VL-7B-Instruct   # ~16 GB bf16 -> run with CUDA_VISIBLE_DEVICES=2 (RTX A5000)
+  device: cuda                # or "auto": split the layers over all visible GPUs (cap each with max_memory)
+  max_memory: null            # e.g. {0: 9GiB, 1: 11GiB} together with device: auto
+  dtype: bfloat16
+  max_new_tokens: 256
+  min_pixels: 200704          # 256 * 28 * 28
+  max_pixels: 3691072         # 4708 * 28 * 28: a 2560x1440 trayview image keeps its resolution (monitor 800x500 unaffected)
+  max_soft_tokens: 1120       # Gemma 4 only (instead of min/max_pixels): 70 | 140 | 280 | 560 | 1120 tokens per image, 48x48 px each
+  fuzzy_threshold: 0.6
+
+# VLM progress judge (taska/orchestrator/progress_judge.py): while the VLA runs, the judge looks at the
+# trayview image and says in_progress / done / failed.  It is re-invoked as soon as its previous verdict
+# is available; a verdict computed on the image taken at step t is applied at step t + latency.
+judge:
+  latency_s: null             # null -> measured wall-clock of each VLM call; number -> fixed seconds
+  max_new_tokens: 100
+  # phased loop (taska/orchestrator/phase_loop.py, phase_judge.py)
+  min_step: 10                # first verdict image once the VLA has acted for one action chunk (not at step 0)
+  confirm: {done: 1, failed: 1}   # act on a done / failed verdict after this many in a row
+  phase_views: {grasp: wrist, lift: box, place: tray}   # judge camera per phase (all 2560x1440)
+  phase_max_new_tokens: 80
+  image_size: null            # [w, h] to downsize the judge images (null = full 2K)
+  # --judge gated (GatedPhaseJudge): judging moments from the robot state; keys = its constructor arguments
+  gated:
+    identity: yolo            # held kind: yolo (policy wrist image) | vlm | none
+    empty_check: sensor       # fingers shut below GRIP_EMPTY_WIDTH: sensor (= empty) | vlm
+    count_view: tray          # tray-count image: tray (trayview crop, outside painted white) | traytop
+    lift_height: 0.08         # hand height above the box floor that opens the lift gate [m]
+    still_steps: 5            # gate checks the hand and fingers must stand still
+    tray_clear_m: 0.03        # place gate: hand this far beyond the tray rim ...
+    place_wait_steps: 30      # ... or open and still for this many checks
+    place_zero_calls: 2       # "no new part" answers in a row before place fails
+
+# Scripted oracle demos (scripts/collect_demos.py)
+oracle:
+  idle_tail_s: 8.0            # after the release: return to the home pose and hold still (recorded)
+  max_regrasps: 2             # missed grasp -> open, rise, pick again in the same recorded episode
+  phase_hold_s: 3.0           # --phased demos: hold still at the end of the grasp and lift phases
+  # per-pick motion variety + shove-and-recover demos for --phased (ScriptedPickPlace, DIVERSIFY_DEFAULTS has the
+  # ranges); null = the fixed oracle motion.  e.g. {push_prob: 0.25} uses the default ranges.
+  diversify: null
