@@ -135,8 +135,3 @@ bash reproduce/03_evaluate.sh outputs/smolvla_taska_v6focus_vis/checkpoints/0200
 - SmolVLA (`lerobot/smolvla_base`): Apache-2.0
 - YOLO11 (Ultralytics): AGPL-3.0. 이 가중치로 미세조정한 YOLO 가중치에도 적용될 수 있습니다
 
-## 인용
-
-```
-(학회 발표 후 추가)
-```
