@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# 학습 데이터·체크포인트를 Hugging Face Hub에 올린다.  (원본 작업 폴더에서 한 번만 실행)
-#   hf auth login                                   # 쓰기 권한 토큰
+# 학습 데이터·체크포인트를 Hugging Face Hub에 올린다.  (끊기면 같은 명령으로 다시 실행하면 이어서 올림)
+#   read -s -p "HF 토큰: " HF_TOKEN && export HF_TOKEN   # 쓰기 권한 토큰 (파일로 저장하지 않음)
 #   HF_OWNER=<사용자_또는_조직> SRC=~/workspace/task_a_env bash huggingface/upload_to_hf.sh [--private]
 # 만드는 저장소
 #   dataset  $HF_OWNER/selection-cue-taska-v5div      중복색칠방식 시연 800 명령 (LeRobot v3.0, 약 3.6 GB)
@@ -8,13 +8,14 @@
 #   dataset  $HF_OWNER/selection-cue-taska-early      초기 단계(v1, v2, v3hl, v4ph) 시연 (선택, EARLY=1, 약 5 GB)
 #   model    $HF_OWNER/selection-cue-smolvla          SmolVLA 체크포인트 7개 + YOLO11s-seg 가중치 (약 10 GB)
 set -euo pipefail
+mkdir -p "${STAGE:-$HOME/workspace/selection_cue_hf_stage}"
 : "${HF_OWNER:?HF_OWNER=<사용자 또는 조직 이름>}"
 SRC=$(readlink -f ${SRC:-$HOME/workspace/task_a_env})
 HERE=$(cd "$(dirname "$0")" && pwd)
 VIS=public; [ "${1:-}" = --private ] && VIS=private
-HF=${HF:-hf}
-STAGE=${STAGE:-$(mktemp -d)}   # 파일 단위 심볼릭 링크로만 구성 (복사 없음; 폴더 링크는 업로드 도구가 따라가지 않음)
-lnk() { cp -rs "$1" "$2"; }   # 원본(절대경로) -> 대상, 파일마다 링크
+HF=${HF:-$( [ -x $HOME/miniconda3/envs/taska/bin/hf ] && echo $HOME/miniconda3/envs/taska/bin/hf || echo hf )}
+STAGE=${STAGE:-$HOME/workspace/selection_cue_hf_stage}   # 고정 위치, 파일 단위 심볼릭 링크로만 구성 (복사 없음; 폴더 링크는 업로드 도구가 따라가지 않음)
+lnk() { [ -e "$2" ] || cp -rs "$1" "$2"; }   # 원본(절대경로) -> 대상, 파일마다 링크
 mk() {  # type repo
   $HF repo create "$2" --repo-type "$1" $([ $VIS = private ] && echo --private) --exist-ok
 }
