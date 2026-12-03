@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # 올려 둔 데이터·체크포인트를 저장소가 기대하는 경로로 받는다. 저장소 루트에서:
-#   HF_OWNER=<사용자_또는_조직> bash huggingface/download_from_hf.sh [data|models|all]
+#   bash huggingface/download_from_hf.sh [data|models|all]
 set -euo pipefail
-: "${HF_OWNER:?HF_OWNER 필요}"
+HF_OWNER=${HF_OWNER:-sscc22}
 cd "$(dirname "$0")/.."
 WHAT=${1:-all}
 if [ $WHAT = data ] || [ $WHAT = all ]; then

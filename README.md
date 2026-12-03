@@ -64,15 +64,16 @@ SmolVLA 시작 모델 `lerobot/smolvla_base`는 처음 학습할 때 Hugging Fac
 ## 학습 데이터와 체크포인트 받기
 
 용량이 커서 GitHub에는 넣지 않았고 Hugging Face Hub에 있습니다.
+지금은 비공개라서 접근 권한이 있는 계정으로 `hf auth login` 한 뒤 받을 수 있습니다.
 
 | 이름 | Hugging Face | 크기 |
 |---|---|---|
-| 중복색칠방식 시연 (v5div) | `https://huggingface.co/datasets/<HF_OWNER>/selection-cue-taska-v5div` | 약 3.6 GB |
-| 단일색칠방식 시연 (v6focus) | `https://huggingface.co/datasets/<HF_OWNER>/selection-cue-taska-v6focus` | 약 3.3 GB |
-| SmolVLA 체크포인트 7개 + YOLO11s-seg 가중치 | `https://huggingface.co/<HF_OWNER>/selection-cue-smolvla` | 약 10 GB |
+| 중복색칠방식 시연 (v5div) | `https://huggingface.co/datasets/sscc22/selection-cue-taska-v5div` | 약 3.6 GB |
+| 단일색칠방식 시연 (v6focus) | `https://huggingface.co/datasets/sscc22/selection-cue-taska-v6focus` | 약 3.3 GB |
+| SmolVLA 체크포인트 7개 + YOLO11s-seg 가중치 | `https://huggingface.co/sscc22/selection-cue-smolvla` | 약 10 GB |
 
 ```bash
-HF_OWNER=<HF_OWNER> bash huggingface/download_from_hf.sh all
+bash huggingface/download_from_hf.sh all
 # data/taska_oracle_v5div, data/taska_oracle_v6focus, checkpoints/<이름>, outputs/yolo_parts/train/weights/best.pt
 ```
 
